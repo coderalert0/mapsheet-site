@@ -562,7 +562,7 @@ In Mapsheet, **+ › From a link or QR code** opens an incident's folder and lis
 
 Source page: https://coderalert0.github.io/mapsheet-site/privacy.html
 
-Effective November 20, 2026.
+Effective December 11, 2026.
 Mapsheet is built so your work stays yours. It has no account and no analytics, and nothing about you is ever sent anywhere.
 
 ## What stays on your device
@@ -586,6 +586,9 @@ Place search: when you search for a place to get its maps, what you type goes to
 Support email: "Email support" and "Email it to us" (when a file can't be added) open a message in your mail app with the app version, iOS version and device model, and the map that couldn't be added if you chose that. Nothing is sent unless you send it, and we use it only to answer you.
 Watched folders: when you watch a map folder, Mapsheet checks that folder's listing in the background now and then (when iOS allows) and shows a notification on your device when new maps appear. It reads only the listing from the folder's own site and sends nothing about you.
 Offline mode (Settings) stops all of these: with it on, Mapsheet never uses the internet.
+
+## Installs from Apple search ads
+When Mapsheet is first opened, it asks Apple, through Apple's AdServices framework, whether it was installed from one of Mapsheet's ads in App Store search, and which one. The answer stays on your device and is used only to open on what you searched for (maps for a place, or adding your own map). To know which screen goes with which ad, it reads a small public file from this website; the request carries nothing about you. Nothing is sent to us or anyone else, no advertising identifier is used and no tracking permission is needed. In Offline mode Mapsheet doesn't ask.
 
 ## Crew nearby
 When you start or join a crew, your phone connects directly to the other crew phones within range, over Wi-Fi and Bluetooth (Apple's peer-to-peer networking, encrypted). No internet or server is involved, and nothing reaches Mapsheet. While you're in a crew, and only when you leave those switches on, the crew sees the name you enter, your position (about every five seconds) and the points, lines, areas and tracks you add or change. Photos are never shared. Nearby phones that aren't in your crew can see that a Mapsheet crew is around, but not its code, names or positions. The crew's points stay on your device until you clear them; positions are forgotten when you leave. iOS asks for Local Network permission the first time you use it.
