@@ -7,6 +7,11 @@
 Pages: the home page (src/pages/home.html), the privacy policy (src/pages/privacy.body.html) and the guides
 (src/pages/guides/*.md, each with a Markdown copy next to its page). Also written: 404.html, sitemap.xml, llms.txt and
 llms-full.txt for AI tools, and the social card img/og.png. Change UPDATED when a page's facts are rechecked.
+
+The free map directory (free-geopdf-maps-by-state.html) is built from src/data/geopdf-sources.json; every link in it
+was opened on the date in src/data/link-check.json. Its find box is tools/directory-filter.js. Tests:
+    node --test tests/                 the directory data and the find box
+    node tests/browser_check.mjs       headless Chrome render, the find box, and axe WCAG 2 A/AA (npm install --no-save axe-core)
 """
 import html
 import json
@@ -113,7 +118,7 @@ TWINS = {"index": ("", "fr/"), "privacy": ("privacy.html", "fr/confidentialite.h
 
 
 def page(slug, title, description, body, *, schema=(), kind="article", current="", root="", markdown_twin=False,
-         robots="index,follow,max-snippet:-1,max-image-preview:large", lang="en"):
+         robots="index,follow,max-snippet:-1,max-image-preview:large", lang="en", scripts=()):
     c = CHROME[lang]
     twin = TWINS.get(slug.removeprefix("fr/"))
     url = BASE + (twin[1] if lang == "fr" else twin[0]) if twin else (BASE if slug == "index" else f"{BASE}{slug}.html")
@@ -189,7 +194,7 @@ def page(slug, title, description, body, *, schema=(), kind="article", current="
     <nav aria-label="App"><p class="foot-title">{c["app"]}</p><a href="{app}">App Store</a><a href="{home}#support">{c["support"]}</a><a href="{home if lang == "fr" else root}{privacy_file}">{c["policy"]}</a><a href="{home if lang == "fr" else root}{terms_file}">{c["terms"]}</a><a href="{root}llms.txt">llms.txt</a></nav>
   </div>
 </footer>
-<script src="{root}site.js"></script>
+{"".join(f'<script src="{root}{js}"></script>' + chr(10) for js in scripts)}<script src="{root}site.js"></script>
 </body>
 </html>
 """
@@ -286,19 +291,167 @@ if art.exists():
     Image.open(art).convert("RGB").resize((180, 180), Image.LANCZOS).save(ROOT / "icon.png", optimize=True)   # favicon and touch icon
 social_card()
 
+
+# ---------- Free GeoPDF map sources by state (src/data/geopdf-sources.json) ----------
+# Official sources only: the USGS, the Forest Service (its own list of national forests and grasslands by state, each
+# forest's "maps and guides" page and its motor vehicle use map page where one was found), the BLM's georeferenced PDF
+# pages, and state agencies whose own page offers free geospatial PDFs. Every link was opened and returned HTTP 200 on
+# DIRECTORY_CHECKED (src/data/link-check.json); src/check.py --external checks them again.
+DIRECTORY = {
+    "slug": "free-geopdf-maps-by-state",
+    "title": "Free GeoPDF and Topo Maps by State: Official Sources (2026)",
+    "description": "Free official GeoPDF and topo map sources for every US state: USGS topos, Forest Service MVUMs and maps, BLM georeferenced PDFs and state agencies.",
+    "h1": "Free GeoPDF and topo maps, state by state",
+    "nav": "Free maps by state",
+    "card": "USGS topos, Forest Service motor vehicle use maps, BLM georeferenced PDFs and state agency maps, with every link checked.",
+}
+DIRECTORY_CHECKED = "2026-12-18"
+STATES = json.loads((ROOT / "src" / "data" / "geopdf-sources.json").read_text())
+EVERY_STATE = [
+    ("USGS topoView", "https://ngmdb.usgs.gov/topoview/viewer/", "Browse and download single USGS topo maps, current US Topo or historical (1884 to 2006), free, as geospatial PDF, GeoTIFF, JPEG or KMZ."),
+    ("The National Map Downloader (USGS)", "https://apps.nationalmap.gov/downloader/", "Order USGS topo maps in bulk for an area, up to 5,000 at once."),
+    ("USGS topoBuilder", "https://www.usgs.gov/programs/national-geospatial-program/topobuilder", "Custom OnDemand Topo maps centred where you choose, as geospatial PDF or TIFF; the download link comes by email."),
+    ("Forest Service FSTopo (FSGeodata Clearinghouse)", "https://data.fs.usda.gov/geodata/vector/index.php", "The Forest Service's own topographic quadrangles; the clearinghouse link opens a Forest Service map viewer."),
+    ("Forest Service maps (national page)", "https://www.fs.usda.gov/visit/maps", "Explains motor vehicle use maps (MVUMs), which each national forest and grassland posts free on its own site."),
+    ("BLM georeferenced PDF maps", "https://www.blm.gov/maps/georeferenced-PDFs", "The Bureau of Land Management's free georeferenced maps, by state office."),
+]
+DIRECTORY_SOURCES = [
+    ("USGS FAQ: How do I find, download, or order topographic maps?", "https://www.usgs.gov/faqs/how-do-i-find-download-or-order-topographic-maps"),
+    ("USGS: Topographic Map Access Points", "https://www.usgs.gov/the-national-map-data-delivery/topographic-map-access-points"),
+    ("Forest Service: Forests and Grasslands, by state", "https://www.fs.usda.gov/visit/forests-and-grasslands"),
+    ("Forest Service: Maps (motor vehicle use maps)", "https://www.fs.usda.gov/visit/maps"),
+    ("BLM: Georeferenced PDF Maps", "https://www.blm.gov/maps/georeferenced-PDFs"),
+]
+
+
+def state_section(st):
+    e = html.escape
+    parts = []
+    if st["forests"]:
+        rows = []
+        for f in st["forests"]:
+            links = [f'<a href="{e(f["url"])}" rel="noopener">{e(f["name"])}</a>']
+            if f.get("maps"):
+                links.append(f'<a href="{e(f["maps"])}" rel="noopener">maps and guides</a>')
+            if f.get("mvum"):
+                links.append(f'<a href="{e(f["mvum"])}" rel="noopener">motor vehicle use maps</a>')
+            rows.append("<li>" + " · ".join(links) + "</li>")
+        parts.append(f'<h4>National forests and grasslands</h4><ul class="src-list">{"".join(rows)}</ul>')
+    if st.get("blm"):
+        b = st["blm"]
+        note = f': includes the {e(b["note"])}' if b.get("note") else ""
+        parts.append(f'<h4>Bureau of Land Management</h4><ul class="src-list"><li><a href="{e(b["url"])}" rel="noopener">{e(b["title"])}</a>{note}</li></ul>')
+    if st["agencies"]:
+        rows = "".join(f'<li><a href="{e(a["url"])}" rel="noopener">{e(a["title"])}</a>: {e(a["note"])}</li>' for a in st["agencies"])
+        parts.append(f'<h4>State agencies</h4><ul class="src-list">{rows}</ul>')
+    if not parts:
+        parts.append(f'<p class="muted">No national forest, BLM georeferenced map collection or state agency GeoPDF page is listed for {e(st["name"])}. The USGS topo maps above cover the whole state.</p>')
+    else:
+        parts.append('<p class="muted">Plus the USGS topo maps above, which cover the whole state.</p>')
+    words = " ".join([st["name"], st["abbr"]] + [f["name"] for f in st["forests"]]).lower()
+    return (f'<section class="state" id="{st["slug"]}" data-search="{e(words)}" aria-labelledby="{st["slug"]}-h">'
+            f'<h3 id="{st["slug"]}-h">{e(st["name"])}</h3>{"".join(parts)}</section>')
+
+
+def directory_page():
+    d, e = DIRECTORY, html.escape
+    url = f'{BASE}{d["slug"]}.html'
+    checked_long = date.fromisoformat(DIRECTORY_CHECKED).strftime("%B %-d, %Y")
+    every = "".join(f'<li><a href="{e(u)}" rel="noopener">{e(n)}</a>: {e(t)}</li>' for n, u, t in EVERY_STATE)
+    jump = "".join(f'<li><a href="#{s["slug"]}">{e(s["name"])}</a></li>' for s in STATES)
+    sections = "".join(state_section(s) for s in STATES)
+    sources = "".join(f'<li><a href="{e(u)}" rel="noopener">{e(n)}</a></li>' for n, u in DIRECTORY_SOURCES)
+    body = f"""<div class="guide directory">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">/</span> <a href="./#guides">Guides</a> <span aria-hidden="true">/</span> <span>{e(d["nav"])}</span></nav>
+<article>
+<h1>{e(d["h1"])}</h1>
+<p class="updated">Every link opened and checked on <time datetime="{DIRECTORY_CHECKED}">{checked_long}</time></p>
+<div class="answer"><h2>Short answer</h2><p>Every state is covered by the USGS's free topo maps (US Topo and historical topographic maps, as geospatial PDF). National forests and grasslands post their maps on their own websites, including the free motor vehicle use maps (MVUMs) the Forest Service says they are required to post online. The BLM publishes georeferenced PDF maps for its western state offices, and some state agencies post GeoPDFs of hunting units, state forests and trails. This page links the official sources only, state by state, including every area in the Forest Service's own list.</p></div>
+
+<h2 id="every-state">For every state</h2>
+<ul class="src-list">{every}</ul>
+
+<h2 id="by-state">By state</h2>
+<div class="state-find" hidden>
+  <label for="state-filter">Find a state or a national forest</label>
+  <input id="state-filter" type="search" autocomplete="off" placeholder="e.g. Idaho, or Boise">
+  <p class="hint" id="state-count" aria-live="polite"></p>
+</div>
+<nav aria-label="States"><ul class="state-jump">{jump}</ul></nav>
+{sections}
+
+<h2 id="open-in-mapsheet">How to open these maps in Mapsheet</h2>
+<ol>
+<li><strong>Download the map while you have a signal.</strong> On an iPhone or iPad, tap the PDF link on the agency's page. Most of these maps are geospatial PDFs (GeoPDFs); a plain PDF shows no position.</li>
+<li><strong>Send it to Mapsheet.</strong> Tap the Share button and choose Mapsheet, or save it to Files and add it with <strong>+</strong> in Mapsheet's map list. To add straight from a page, copy the PDF's link and use <strong>+ › From a link or QR code</strong>.</li>
+<li><strong>Or skip the download step.</strong> Mapsheet's <strong>Find free maps</strong> (or <strong>+ › Free maps for a place</strong>) lists USGS US Topo and historical topos, Forest Service FSTopo maps and motor vehicle use maps for many forests, near you or for any place you search, and downloads each one from its publisher.</li>
+<li><strong>Go offline.</strong> Once a map is on your device, your GPS position shows on it with no cell signal.</li>
+</ol>
+<p>Mapsheet opens geospatial PDFs in both common encodings (the ISO 32000 geospatial format and the OGC/TerraGo one) and GeoTIFFs. If one of these maps won't open, use <strong>Email it to us</strong> on the message Mapsheet shows. Mapsheet is free for 3 maps at a time; maps never lock.</p>
+
+<section class="tool-notes" aria-labelledby="about-h">
+<h2 id="about-h">About this list</h2>
+<ul>
+<li><strong>Official sources only.</strong> Federal agencies (USGS, Forest Service, BLM) and state agencies' own websites. No map stores, no re-hosted copies.</li>
+<li><strong>National forests</strong> are the Forest Service's own list of forests and grasslands by state; a forest that spans states appears under each. The "motor vehicle use maps" link appears where we found the forest's MVUM page; otherwise look under its maps and guides.</li>
+<li><strong>State agencies</strong> are listed where we found an official page offering free geospatial PDFs. Many other states publish maps too; this list doesn't claim to be complete.</li>
+<li><strong>Check the date on a map.</strong> MVUMs are updated as routes change, and the Forest Service asks you to download a current one each time. Agencies move pages; if a link here breaks, tell us.</li>
+</ul>
+</section>
+
+<aside class="app-cta">
+  <div><h2>Your maps, with you on them</h2><p>Mapsheet shows your position on geospatial PDFs and GeoTIFFs with no signal: points, tracks, areas, UTM and MGRS. Free for 3 maps, on iPhone and iPad.</p></div>
+  <a class="badge" href="{e(app_link('web-' + d['slug']))}"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+</aside>
+<section class="sources"><h2>Sources</h2><ul>{sources}</ul><p class="muted">Each state's links are themselves the sources for that state.</p></section>
+<section class="related"><h2>Related guides</h2><ul><li><a href="free-topo-maps-as-geospatial-pdf.html">Where can I download free topo maps as geospatial PDFs?</a></li><li><a href="forest-service-mvum-on-your-phone.html">How do I get a Forest Service motor vehicle use map on my phone, offline?</a></li><li><a href="what-is-a-geospatial-pdf.html">What makes a PDF geospatial?</a></li></ul></section>
+</article>
+</div>"""
+    crumbs = [("Home", BASE), ("Guides", BASE + "#guides"), (d["nav"], url)]
+    schema = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": d["h1"], "description": d["description"],
+         "datePublished": DIRECTORY_CHECKED, "dateModified": DIRECTORY_CHECKED, "mainEntityOfPage": url, "image": BASE + "img/og.png",
+         "author": PUBLISHER, "publisher": PUBLISHER, "inLanguage": "en-US",
+         "about": [{"@type": "Place", "name": s["name"]} for s in STATES]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
+    ]
+    return page(d["slug"], d["title"], d["description"], body, schema=schema, current="guides", scripts=["tools/directory-filter.js"])
+
+
+def directory_markdown():
+    lines = [f'# {DIRECTORY["h1"]}', "", f'Source page: {BASE}{DIRECTORY["slug"]}.html',
+             f"Every link opened and checked on {date.fromisoformat(DIRECTORY_CHECKED).strftime('%B %-d, %Y')}. Official sources only.", "",
+             "## For every state", ""]
+    lines += [f"- [{n}]({u}): {t}" for n, u, t in EVERY_STATE]
+    lines += ["", "## By state"]
+    for s in STATES:
+        lines += ["", f'### {s["name"]}', ""]
+        for f in s["forests"]:
+            extra = (f' · [maps and guides]({f["maps"]})' if f.get("maps") else "") + (f' · [motor vehicle use maps]({f["mvum"]})' if f.get("mvum") else "")
+            lines.append(f'- [{f["name"]}]({f["url"]}){extra}')
+        if s.get("blm"):
+            lines.append(f'- [{s["blm"]["title"]}]({s["blm"]["url"]})')
+        lines += [f'- [{a["title"]}]({a["url"]}): {a["note"]}' for a in s["agencies"]]
+        if not (s["forests"] or s.get("blm") or s["agencies"]):
+            lines.append("- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.")
+    return "\n".join(lines) + "\n"
+
 guides = [parse(p) for p in sorted((PAGES / "guides").glob("*.md"))]
 order = ["what-is-a-geospatial-pdf", "forest-service-mvum-on-your-phone", "switching-from-avenza-maps", "free-topo-maps-as-geospatial-pdf",
          "utm-and-mgrs-coordinates-explained", "phone-gps-accuracy-in-the-field"]
 guides.sort(key=lambda g: order.index(g["slug"]) if g["slug"] in order else len(order))
 by_slug = {g["slug"]: g for g in guides}
-FOOTER_GUIDES = "".join(f'<a href="{g["slug"]}.html">{html.escape(g["nav"])}</a>' for g in guides)
+FOOTER_GUIDES = f'<a href="{DIRECTORY["slug"]}.html">{html.escape(DIRECTORY["nav"])}</a>' + "".join(f'<a href="{g["slug"]}.html">{html.escape(g["nav"])}</a>' for g in guides)
 
+(ROOT / f'{DIRECTORY["slug"]}.html').write_text(directory_page())
 for g in guides:
     (ROOT / f'{g["slug"]}.html').write_text(guide_page(g, by_slug))
     (ROOT / f'{g["slug"]}.md').write_text(guide_markdown(g))
 
 # Home
-cards = "".join(f'<li><a href="{g["slug"]}.html"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides)
+cards = (f'<li><a href="{DIRECTORY["slug"]}.html"><strong>{html.escape(DIRECTORY["h1"])}</strong><span>{html.escape(DIRECTORY["card"])}</span></a></li>'
+         + "".join(f'<li><a href="{g["slug"]}.html"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides))
 home = (PAGES / "home.html").read_text().replace("{APP}", html.escape(app_link("web-home"))).replace("{GUIDES}", f'<ul class="guides">{cards}</ul>')
 faqs = re.findall(r"<details><summary>(.+?)</summary><p>(.+?)</p></details>", home)
 SHOTS = ["map", "places", "fires", "freemaps", "crewnearby", "ready"]
@@ -343,7 +496,7 @@ terms = (PAGES / "terms.body.html").read_text()
 # French (for Quebec and New Brunswick crews): the home page and the privacy policy, under fr/. The guides stay in English.
 FR = ROOT / "fr"
 FR.mkdir(exist_ok=True)
-cards_fr = "".join(f'<li><a href="../{g["slug"]}.html" hreflang="en"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides)
+cards_fr = f'<li><a href="../{DIRECTORY["slug"]}.html" hreflang="en"><strong>{html.escape(DIRECTORY["h1"])}</strong><span>{html.escape(DIRECTORY["card"])}</span></a></li>' + "".join(f'<li><a href="../{g["slug"]}.html" hreflang="en"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides)
 home_fr = (PAGES / "home.fr.html").read_text().replace("{APP}", html.escape(app_link("web-fr-home", "fr"))).replace("{GUIDES}", f'<ul class="guides">{cards_fr}</ul>')
 faqs_fr = re.findall(r"<details><summary>(.+?)</summary><p>(.+?)</p></details>", home_fr)
 HOME_TITLE_FR = "Mapsheet : cartes PDF hors ligne et GPS pour iPhone et iPad"
@@ -372,9 +525,10 @@ missing = '<div class="doc"><h1>Page not found</h1><p>That page has moved or nev
 (ROOT / "404.html").write_text(page("404", f"Page not found · {NAME}", "This page could not be found.", missing, robots="noindex", root="/mapsheet-site/"))
 
 # Sitemap
-urls = ([(BASE, "1.0"), (f"{BASE}fr/", "0.9")] + [(f'{BASE}{g["slug"]}.html', "0.8") for g in guides]
+urls = ([(BASE, "1.0"), (f"{BASE}fr/", "0.9"), (f'{BASE}{DIRECTORY["slug"]}.html', "0.9")] + [(f'{BASE}{g["slug"]}.html', "0.8") for g in guides]
         + [(f"{BASE}privacy.html", "0.3"), (f"{BASE}fr/confidentialite.html", "0.3"), (f"{BASE}terms.html", "0.3"), (f"{BASE}fr/conditions.html", "0.3")])
 guide_dates = {f'{BASE}{g["slug"]}.html': g["updated"] for g in guides}
+guide_dates[f'{BASE}{DIRECTORY["slug"]}.html'] = DIRECTORY_CHECKED
 entries = "".join(f"  <url><loc>{u}</loc><lastmod>{guide_dates.get(u, UPDATED)}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
 (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}</urlset>\n')
 # robots.txt only counts at a host's root, so on github.io this copy is a pointer for tools that read it here; the sitemap
@@ -383,7 +537,8 @@ entries = "".join(f"  <url><loc>{u}</loc><lastmod>{guide_dates.get(u, UPDATED)}<
 
 # llms.txt and the full text for AI tools
 facts = "\n".join(f"- {f}" for f in FACTS)
-links = "\n".join(f'- [{g["h1"]}]({BASE}{g["slug"]}.md): {g["description"]}' for g in guides)
+links = (f'- [{DIRECTORY["h1"]}]({BASE}{DIRECTORY["slug"]}.html): {DIRECTORY["description"]}\n'
+         + "\n".join(f'- [{g["h1"]}]({BASE}{g["slug"]}.md): {g["description"]}' for g in guides))
 (ROOT / "llms.txt").write_text(f"""# {NAME}
 
 > {SUMMARY}
@@ -416,8 +571,9 @@ privacy_md = re.sub(r"<h1>(.+?)</h1>", r"", privacy_md)
 privacy_md = "\n".join(l.strip() for l in plain(privacy_md.replace("laddothis at gmail dot com", "laddothis@gmail.com")).splitlines() if l.strip())
 privacy_md = re.sub(r"\n(## )", r"\n\n\1", privacy_md)
 full = [f"# {NAME}\n\n> {SUMMARY}\n\n{DISCLAIMER} Checked on {UPDATED_LONG}. Source: {BASE}\n\n## Key facts\n\n{facts}\n\n## Questions and answers\n\n{qa}"]
+full += [directory_markdown()]
 full += [guide_markdown(g) for g in guides]
 full.append(f"# Mapsheet privacy policy\n\nSource page: {BASE}privacy.html\n\n{privacy_md}\n")
 (ROOT / "llms-full.txt").write_text("\n\n---\n\n".join(full))
 (ROOT / ".nojekyll").write_text("")
-print(f"built home, privacy, their French pages, 404 and {len(guides)} guides")
+print(f"built home, privacy, their French pages, 404, the map directory ({len(STATES)} states) and {len(guides)} guides")

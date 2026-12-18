@@ -21,6 +21,7 @@ Mapsheet shows positions from your device's GPS. Check what a map shows against 
 
 ## Guides
 
+- [Free GeoPDF and topo maps, state by state](https://coderalert0.github.io/mapsheet-site/free-geopdf-maps-by-state.html): Free official GeoPDF and topo map sources for every US state: USGS topos, Forest Service MVUMs and maps, BLM georeferenced PDFs and state agencies.
 - [What is a geospatial PDF?](https://coderalert0.github.io/mapsheet-site/what-is-a-geospatial-pdf.md): A geospatial PDF is a map PDF that stores its own coordinates. Learn the two encodings, how to check a file, and how ArcGIS Pro, QGIS and the USGS make them.
 - [How do I get a Forest Service motor vehicle use map on my phone, offline?](https://coderalert0.github.io/mapsheet-site/forest-service-mvum-on-your-phone.md): How to put a national forest's Motor Vehicle Use Map on your phone and see where you are on it with no signal, now that Forest Service maps are leaving the Avenza Map Store.
 - [Avenza Maps changed in 2026. How do I move my maps?](https://coderalert0.github.io/mapsheet-site/switching-from-avenza-maps.md): What changed in Avenza Maps' plans in 2026, and how to move your PDF maps and placemarks to another offline map app without losing them.

@@ -1,0 +1,1699 @@
+[
+ {
+  "name": "Alabama",
+  "abbr": "AL",
+  "slug": "alabama",
+  "forests": [
+   {
+    "name": "Conecuh National Forest",
+    "url": "https://www.fs.usda.gov/r08/alabama/recreation/conecuh-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/alabama/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Talladega National Forest",
+    "url": "https://www.fs.usda.gov/r08/alabama/recreation/talladega-national-forest-0",
+    "maps": "https://www.fs.usda.gov/r08/alabama/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Tuskegee National Forest",
+    "url": "https://www.fs.usda.gov/r08/alabama/recreation/tuskegee-national-forest-0",
+    "maps": "https://www.fs.usda.gov/r08/alabama/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "William B. Bankhead National Forest",
+    "url": "https://www.fs.usda.gov/r08/alabama/recreation/bankhead-national-forest-0",
+    "maps": "https://www.fs.usda.gov/r08/alabama/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "National Forests in Alabama",
+    "url": "https://www.fs.usda.gov/r08/alabama",
+    "maps": "https://www.fs.usda.gov/r08/alabama/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Alaska",
+  "abbr": "AK",
+  "slug": "alaska",
+  "forests": [
+   {
+    "name": "Chugach National Forest",
+    "url": "https://www.fs.usda.gov/r10/chugach",
+    "maps": "https://www.fs.usda.gov/r10/chugach/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r10/chugach/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Tongass National Forest",
+    "url": "https://www.fs.usda.gov/r10/tongass",
+    "maps": "https://www.fs.usda.gov/r10/tongass/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r10/tongass/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": {
+   "title": "BLM Alaska georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/alaska",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "Arizona",
+  "abbr": "AZ",
+  "slug": "arizona",
+  "forests": [
+   {
+    "name": "Apache-Sitgreaves National Forests",
+    "url": "https://www.fs.usda.gov/r03/apache-sitgreaves",
+    "maps": "https://www.fs.usda.gov/r03/apache-sitgreaves/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Coconino National Forest",
+    "url": "https://www.fs.usda.gov/r03/coconino",
+    "maps": "https://www.fs.usda.gov/r03/coconino/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Coronado National Forest",
+    "url": "https://www.fs.usda.gov/r03/coronado",
+    "maps": "https://www.fs.usda.gov/r03/coronado/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/coronado/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Kaibab National Forest",
+    "url": "https://www.fs.usda.gov/r03/kaibab",
+    "maps": "https://www.fs.usda.gov/r03/kaibab/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Prescott National Forest",
+    "url": "https://www.fs.usda.gov/r03/prescott",
+    "maps": "https://www.fs.usda.gov/r03/prescott/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Tonto National Forest",
+    "url": "https://www.fs.usda.gov/r03/tonto",
+    "maps": "https://www.fs.usda.gov/r03/tonto/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Baaj Nwaavjo I’tah Kukveni—Ancestral Footprints of the Grand Canyon National Monument",
+    "url": "https://www.fs.usda.gov/r03/kaibab/newsroom/stories/preserving-sacred-ancestral-lands",
+    "maps": "https://www.fs.usda.gov/r03/kaibab/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": {
+   "title": "BLM Arizona georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/arizona",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "Arkansas",
+  "abbr": "AR",
+  "slug": "arkansas",
+  "forests": [
+   {
+    "name": "Ouachita National Forest",
+    "url": "https://www.fs.usda.gov/r08/ouachita",
+    "maps": "https://www.fs.usda.gov/r08/ouachita/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Ozark-St. Francis National Forest",
+    "url": "https://www.fs.usda.gov/r08/ozark-stfrancis",
+    "maps": "https://www.fs.usda.gov/r08/ozark-stfrancis/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "California",
+  "abbr": "CA",
+  "slug": "california",
+  "forests": [
+   {
+    "name": "Angeles National Forest",
+    "url": "https://www.fs.usda.gov/r05/angeles",
+    "maps": "https://www.fs.usda.gov/r05/angeles/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Cleveland National Forest",
+    "url": "https://www.fs.usda.gov/r05/cleveland",
+    "maps": "https://www.fs.usda.gov/r05/cleveland/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Eldorado National Forest",
+    "url": "https://www.fs.usda.gov/r05/eldorado",
+    "maps": "https://www.fs.usda.gov/r05/eldorado/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Giant Sequoia National Monument",
+    "url": "https://www.fs.usda.gov/r05/sequoia/recreation/explore-forest",
+    "maps": "https://www.fs.usda.gov/r05/sequoia/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Humboldt-Toiyabe National Forest",
+    "url": "https://www.fs.usda.gov/r04/humboldt-toiyabe",
+    "maps": "https://www.fs.usda.gov/r04/humboldt-toiyabe/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/humboldt-toiyabe/data-tools/interactive-maps/motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Inyo National Forest",
+    "url": "https://www.fs.usda.gov/r05/inyo",
+    "maps": "https://www.fs.usda.gov/r05/inyo/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Klamath National Forest",
+    "url": "https://www.fs.usda.gov/r05/klamath",
+    "maps": "https://www.fs.usda.gov/r05/klamath/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Lake Tahoe Basin Management Unit",
+    "url": "https://www.fs.usda.gov/r05/laketahoebasin",
+    "maps": "https://www.fs.usda.gov/r05/laketahoebasin/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Lassen National Forest",
+    "url": "https://www.fs.usda.gov/r05/lassen",
+    "maps": "https://www.fs.usda.gov/r05/lassen/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Los Padres National Forest",
+    "url": "https://www.fs.usda.gov/r05/lospadres",
+    "maps": "https://www.fs.usda.gov/r05/lospadres/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Mendocino National Forest",
+    "url": "https://www.fs.usda.gov/r05/mendocino",
+    "maps": "https://www.fs.usda.gov/r05/mendocino/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Modoc National Forest",
+    "url": "https://www.fs.usda.gov/r05/modoc",
+    "maps": "https://www.fs.usda.gov/r05/modoc/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Plumas National Forest",
+    "url": "https://www.fs.usda.gov/r05/plumas",
+    "maps": "https://www.fs.usda.gov/r05/plumas/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Rogue River-Siskiyou National Forest",
+    "url": "https://www.fs.usda.gov/r06/rogue-siskiyou",
+    "maps": "https://www.fs.usda.gov/r06/rogue-siskiyou/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "John Wayne National Forest",
+    "url": "https://www.fs.usda.gov/r05/johnwayne",
+    "maps": "https://www.fs.usda.gov/r05/johnwayne/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Sequoia National Forest",
+    "url": "https://www.fs.usda.gov/r05/sequoia",
+    "maps": "https://www.fs.usda.gov/r05/sequoia/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Shasta-Trinity National Forest",
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity",
+    "maps": "https://www.fs.usda.gov/r05/shasta-trinity/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Sierra National Forest",
+    "url": "https://www.fs.usda.gov/r05/sierra",
+    "maps": "https://www.fs.usda.gov/r05/sierra/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Six Rivers National Forest",
+    "url": "https://www.fs.usda.gov/r05/sixrivers",
+    "maps": "https://www.fs.usda.gov/r05/sixrivers/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/sixrivers/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Stanislaus National Forest",
+    "url": "https://www.fs.usda.gov/r05/stanislaus",
+    "maps": "https://www.fs.usda.gov/r05/stanislaus/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Tahoe National Forest",
+    "url": "https://www.fs.usda.gov/r05/tahoe",
+    "maps": "https://www.fs.usda.gov/r05/tahoe/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/tahoe/maps-guides/motor-vehicle-use"
+   },
+   {
+    "name": "Butte Valley National Grassland",
+    "url": "https://www.fs.usda.gov/r05/klamath/about-area/butte-valley-national-grassland",
+    "maps": "https://www.fs.usda.gov/r05/klamath/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   }
+  ],
+  "blm": {
+   "title": "BLM California georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/california",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "Colorado",
+  "abbr": "CO",
+  "slug": "colorado",
+  "forests": [
+   {
+    "name": "Arapaho and Roosevelt National Forests & Pawnee National Grassland",
+    "url": "https://www.fs.usda.gov/r02/arp",
+    "maps": "https://www.fs.usda.gov/r02/arp/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/arp/maps-guides/motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Comanche National Grassland",
+    "url": "https://www.fs.usda.gov/r02/psicc/recreation/comanche-national-grassland-0",
+    "maps": "https://www.fs.usda.gov/r02/psicc/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Grand Mesa, Uncompahgre and Gunnison National Forests",
+    "url": "https://www.fs.usda.gov/r02/gmug",
+    "maps": "https://www.fs.usda.gov/r02/gmug/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/gmug/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Medicine Bow-Routt National Forests & Thunder Basin National Grassland",
+    "url": "https://www.fs.usda.gov/r02/mbrtb",
+    "maps": "https://www.fs.usda.gov/r02/mbrtb/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Pawnee National Grassland",
+    "url": "https://www.fs.usda.gov/r02/arp/recreation/pawnee-national-grassland",
+    "maps": "https://www.fs.usda.gov/r02/arp/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/arp/maps-guides/motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Pike-San Isabel National Forests",
+    "url": "https://www.fs.usda.gov/r02/psicc",
+    "maps": "https://www.fs.usda.gov/r02/psicc/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Rio Grande National Forest",
+    "url": "https://www.fs.usda.gov/r02/riogrande",
+    "maps": "https://www.fs.usda.gov/r02/riogrande/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/riogrande/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Routt National Forest",
+    "url": "https://www.fs.usda.gov/r02/mbrtb",
+    "maps": "https://www.fs.usda.gov/r02/mbrtb/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "San Isabel National Forest",
+    "url": "https://www.fs.usda.gov/r02/psicc",
+    "maps": "https://www.fs.usda.gov/r02/psicc/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "San Juan National Forest",
+    "url": "https://www.fs.usda.gov/r02/sanjuan",
+    "maps": "https://www.fs.usda.gov/r02/sanjuan/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/sanjuan/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "White River National Forest",
+    "url": "https://www.fs.usda.gov/r02/whiteriver",
+    "maps": "https://www.fs.usda.gov/r02/whiteriver/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/whiteriver/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": {
+   "title": "BLM Colorado georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/colorado",
+   "note": ""
+  },
+  "agencies": [
+   {
+    "title": "Colorado Parks and Wildlife: Map Library",
+    "url": "https://cpw.state.co.us/maps-and-gis",
+    "note": "More than 900 map files, filterable by county and map type; CPW says it holds GeoPDF maps for phones."
+   }
+  ]
+ },
+ {
+  "name": "Connecticut",
+  "abbr": "CT",
+  "slug": "connecticut",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Delaware",
+  "abbr": "DE",
+  "slug": "delaware",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "District of Columbia",
+  "abbr": "DC",
+  "slug": "district-of-columbia",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Florida",
+  "abbr": "FL",
+  "slug": "florida",
+  "forests": [
+   {
+    "name": "Apalachicola National Forest",
+    "url": "https://www.fs.usda.gov/r08/florida/recreation/apalachicola-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/florida/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Ocala National Forest",
+    "url": "https://www.fs.usda.gov/r08/florida/recreation/ocala-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/florida/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Osceola National Forest",
+    "url": "https://www.fs.usda.gov/r08/florida/recreation/osceola-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/florida/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "National Forests in Florida",
+    "url": "https://www.fs.usda.gov/r08/florida",
+    "maps": "https://www.fs.usda.gov/r08/florida/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": {
+   "title": "BLM Eastern States georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/eastern-states",
+   "note": "Jupiter Inlet Lighthouse map"
+  },
+  "agencies": []
+ },
+ {
+  "name": "Georgia",
+  "abbr": "GA",
+  "slug": "georgia",
+  "forests": [
+   {
+    "name": "Chattahoochee-Oconee National Forests",
+    "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee",
+    "maps": "https://www.fs.usda.gov/r08/chattahoochee-oconee/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Hawaii",
+  "abbr": "HI",
+  "slug": "hawaii",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Idaho",
+  "abbr": "ID",
+  "slug": "idaho",
+  "forests": [
+   {
+    "name": "Boise National Forest",
+    "url": "https://www.fs.usda.gov/r04/boise",
+    "maps": "https://www.fs.usda.gov/r04/boise/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/boise/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Caribou-Targhee National Forest",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee",
+    "maps": "https://www.fs.usda.gov/r04/caribou-targhee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Curlew National Grassland",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee",
+    "maps": "https://www.fs.usda.gov/r04/caribou-targhee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Hells Canyon National Recreational Area",
+    "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area",
+    "maps": "https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Idaho Panhandle National Forests",
+    "url": "https://www.fs.usda.gov/r01/idahopanhandle",
+    "maps": "https://www.fs.usda.gov/r01/idahopanhandle/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Nez Perce-Clearwater National Forests",
+    "url": "https://www.fs.usda.gov/r01/nezperce-clearwater",
+    "maps": "https://www.fs.usda.gov/r01/nezperce-clearwater/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Payette National Forest",
+    "url": "https://www.fs.usda.gov/r04/payette",
+    "maps": "https://www.fs.usda.gov/r04/payette/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/payette/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Salmon-Challis National Forest",
+    "url": "https://www.fs.usda.gov/r04/salmon-challis",
+    "maps": "https://www.fs.usda.gov/r04/salmon-challis/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/salmon-challis/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Sawtooth National Forest",
+    "url": "https://www.fs.usda.gov/r04/sawtooth",
+    "maps": "https://www.fs.usda.gov/r04/sawtooth/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/sawtooth/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Uinta-Wasatch-Cache National Forest",
+    "url": "https://www.fs.usda.gov/r04/uinta-wasatch-cache",
+    "maps": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Wallowa-Whitman National Forest",
+    "url": "https://www.fs.usda.gov/r06/wallowa-whitman",
+    "maps": "https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum"
+   }
+  ],
+  "blm": {
+   "title": "BLM Idaho georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/idaho",
+   "note": ""
+  },
+  "agencies": [
+   {
+    "title": "Idaho Fish and Game: Hunt Area Map Index",
+    "url": "https://idfg.idaho.gov/ifwis/huntplanner/mapindex.aspx",
+    "note": "A georeferenced PDF (600 dpi) for each hunt area."
+   }
+  ]
+ },
+ {
+  "name": "Illinois",
+  "abbr": "IL",
+  "slug": "illinois",
+  "forests": [
+   {
+    "name": "Midewin National Tallgrass Prairie",
+    "url": "https://www.fs.usda.gov/r09/midewin",
+    "maps": "https://www.fs.usda.gov/r09/midewin/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Shawnee National Forest",
+    "url": "https://www.fs.usda.gov/r09/shawnee",
+    "maps": "https://www.fs.usda.gov/r09/shawnee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/shawnee/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Indiana",
+  "abbr": "IN",
+  "slug": "indiana",
+  "forests": [
+   {
+    "name": "Hoosier National Forest",
+    "url": "https://www.fs.usda.gov/r09/hoosier",
+    "maps": "https://www.fs.usda.gov/r09/hoosier/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/hoosier/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Iowa",
+  "abbr": "IA",
+  "slug": "iowa",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Kansas",
+  "abbr": "KS",
+  "slug": "kansas",
+  "forests": [
+   {
+    "name": "Cimarron National Grassland",
+    "url": "https://www.fs.usda.gov/r02/psicc/maps-guides",
+    "maps": null,
+    "mvum": "https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Kentucky",
+  "abbr": "KY",
+  "slug": "kentucky",
+  "forests": [
+   {
+    "name": "Daniel Boone National Forest",
+    "url": "https://www.fs.usda.gov/r08/danielboone",
+    "maps": "https://www.fs.usda.gov/r08/danielboone/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "George Washington and Jefferson National Forests",
+    "url": "https://www.fs.usda.gov/r08/gwj",
+    "maps": "https://www.fs.usda.gov/r08/gwj/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Louisiana",
+  "abbr": "LA",
+  "slug": "louisiana",
+  "forests": [
+   {
+    "name": "Kisatchie National Forest",
+    "url": "https://www.fs.usda.gov/r08/kisatchie",
+    "maps": "https://www.fs.usda.gov/r08/kisatchie/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Maine",
+  "abbr": "ME",
+  "slug": "maine",
+  "forests": [
+   {
+    "name": "White Mountain National Forest",
+    "url": "https://www.fs.usda.gov/r09/whitemountain",
+    "maps": "https://www.fs.usda.gov/r09/whitemountain/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/whitemountain/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Maryland",
+  "abbr": "MD",
+  "slug": "maryland",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Massachusetts",
+  "abbr": "MA",
+  "slug": "massachusetts",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Michigan",
+  "abbr": "MI",
+  "slug": "michigan",
+  "forests": [
+   {
+    "name": "Hiawatha National Forest",
+    "url": "https://www.fs.usda.gov/r09/hiawatha",
+    "maps": "https://www.fs.usda.gov/r09/hiawatha/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Huron-Manistee National Forest",
+    "url": "https://www.fs.usda.gov/r09/huron-manistee",
+    "maps": "https://www.fs.usda.gov/r09/huron-manistee/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Ottawa National Forest",
+    "url": "https://www.fs.usda.gov/r09/ottawa",
+    "maps": "https://www.fs.usda.gov/r09/ottawa/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/ottawa/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Minnesota",
+  "abbr": "MN",
+  "slug": "minnesota",
+  "forests": [
+   {
+    "name": "Chippewa National Forest",
+    "url": "https://www.fs.usda.gov/r09/chippewa",
+    "maps": "https://www.fs.usda.gov/r09/chippewa/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Superior National Forest",
+    "url": "https://www.fs.usda.gov/r09/superior",
+    "maps": "https://www.fs.usda.gov/r09/superior/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/superior/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": [
+   {
+    "title": "Minnesota DNR: GeoPDF maps",
+    "url": "https://www.dnr.state.mn.us/mobile/geopdf/index.html",
+    "note": "State forests, parks and trails, hunter walking trails, and OHV and snowmobile trails."
+   }
+  ]
+ },
+ {
+  "name": "Mississippi",
+  "abbr": "MS",
+  "slug": "mississippi",
+  "forests": [
+   {
+    "name": "Bienville National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/offices/bienville-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "De Soto National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/recreation/de-soto-ranger-district",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Delta National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/recreation/delta-national-forest-campsites",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Holly Springs National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/recreation/holly-springs",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Homochitto National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/recreation/homochitto",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Tombigbee National Forest",
+    "url": "https://www.fs.usda.gov/r08/mississippi/recreation/tombigbee",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "National Forests in Mississippi",
+    "url": "https://www.fs.usda.gov/r08/mississippi",
+    "maps": "https://www.fs.usda.gov/r08/mississippi/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Missouri",
+  "abbr": "MO",
+  "slug": "missouri",
+  "forests": [
+   {
+    "name": "Mark Twain National Forest",
+    "url": "https://www.fs.usda.gov/r09/marktwain",
+    "maps": "https://www.fs.usda.gov/r09/marktwain/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/marktwain/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Montana",
+  "abbr": "MT",
+  "slug": "montana",
+  "forests": [
+   {
+    "name": "Beaverhead-Deerlodge National Forest",
+    "url": "https://www.fs.usda.gov/r01/beaverhead-deerlodge",
+    "maps": "https://www.fs.usda.gov/r01/beaverhead-deerlodge/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Bitterroot National Forest",
+    "url": "https://www.fs.usda.gov/r01/bitterroot",
+    "maps": "https://www.fs.usda.gov/r01/bitterroot/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r01/bitterroot/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Caribou-Targhee National Forest",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee",
+    "maps": "https://www.fs.usda.gov/r04/caribou-targhee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Custer Gallatin National Forest",
+    "url": "https://www.fs.usda.gov/r01/custergallatin",
+    "maps": "https://www.fs.usda.gov/r01/custergallatin/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Flathead National Forest",
+    "url": "https://www.fs.usda.gov/r01/flathead",
+    "maps": "https://www.fs.usda.gov/r01/flathead/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r01/flathead/multimedia/publications/flathead-national-forest-mvums"
+   },
+   {
+    "name": "Helena-Lewis and Clark National Forest",
+    "url": "https://www.fs.usda.gov/r01/helena-lewisclark",
+    "maps": "https://www.fs.usda.gov/r01/helena-lewisclark/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r01/helena-lewisclark/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Idaho Panhandle National Forests",
+    "url": "https://www.fs.usda.gov/r01/idahopanhandle",
+    "maps": "https://www.fs.usda.gov/r01/idahopanhandle/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Kootenai National Forest",
+    "url": "https://www.fs.usda.gov/r01/kootenai",
+    "maps": "https://www.fs.usda.gov/r01/kootenai/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Lolo National Forest",
+    "url": "https://www.fs.usda.gov/r01/lolo",
+    "maps": "https://www.fs.usda.gov/r01/lolo/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": {
+   "title": "BLM Montana-Dakotas georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/montana-dakotas",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "Nebraska",
+  "abbr": "NE",
+  "slug": "nebraska",
+  "forests": [
+   {
+    "name": "Buffalo Gap National Grassland",
+    "url": "https://www.fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Nebraska National Forest",
+    "url": "https://www.fs.usda.gov/r02/nebraska",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Oglala National Grassland",
+    "url": "https://www.fs.usda.gov/r02/nebraska/recreation/oglala-national-grassland",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Samuel R. McKelvie National Forest",
+    "url": "https://www.fs.usda.gov/r02/nebraska/recreation/samuel-r-mckelvie-national-forest-0",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Nevada",
+  "abbr": "NV",
+  "slug": "nevada",
+  "forests": [
+   {
+    "name": "Eldorado National Forest",
+    "url": "https://www.fs.usda.gov/r05/eldorado",
+    "maps": "https://www.fs.usda.gov/r05/eldorado/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Humboldt-Toiyabe National Forest",
+    "url": "https://www.fs.usda.gov/r04/humboldt-toiyabe",
+    "maps": "https://www.fs.usda.gov/r04/humboldt-toiyabe/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/humboldt-toiyabe/data-tools/interactive-maps/motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Lake Tahoe Basin Management Unit",
+    "url": "https://www.fs.usda.gov/r05/laketahoebasin",
+    "maps": "https://www.fs.usda.gov/r05/laketahoebasin/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   }
+  ],
+  "blm": {
+   "title": "BLM Nevada georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/nevada",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "New Hampshire",
+  "abbr": "NH",
+  "slug": "new-hampshire",
+  "forests": [
+   {
+    "name": "White Mountain National Forest",
+    "url": "https://www.fs.usda.gov/r09/whitemountain",
+    "maps": "https://www.fs.usda.gov/r09/whitemountain/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/whitemountain/multimedia/publications/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "New Jersey",
+  "abbr": "NJ",
+  "slug": "new-jersey",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "New Mexico",
+  "abbr": "NM",
+  "slug": "new-mexico",
+  "forests": [
+   {
+    "name": "Carson National Forest",
+    "url": "https://www.fs.usda.gov/r03/carson",
+    "maps": "https://www.fs.usda.gov/r03/carson/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/carson/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Cibola National Forest",
+    "url": "https://www.fs.usda.gov/r03/cibola",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Coronado National Forest",
+    "url": "https://www.fs.usda.gov/r03/coronado",
+    "maps": "https://www.fs.usda.gov/r03/coronado/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/coronado/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Gila National Forest",
+    "url": "https://www.fs.usda.gov/r03/gila",
+    "maps": "https://www.fs.usda.gov/r03/gila/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/gila/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Kiowa National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/kiowa-national-grasslands-0",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Lincoln National Forest",
+    "url": "https://www.fs.usda.gov/r03/lincoln",
+    "maps": "https://www.fs.usda.gov/r03/lincoln/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/lincoln/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Santa Fe National Forest",
+    "url": "https://www.fs.usda.gov/r03/santafe",
+    "maps": "https://www.fs.usda.gov/r03/santafe/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/santafe/maps-guides/santa-fe-national-forest-motor-vehicle-use-maps"
+   }
+  ],
+  "blm": {
+   "title": "BLM New Mexico georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/new-mexico",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "New York",
+  "abbr": "NY",
+  "slug": "new-york",
+  "forests": [
+   {
+    "name": "Green Mountain and Finger Lakes National Forests",
+    "url": "https://www.fs.usda.gov/r09/gmfl",
+    "maps": "https://www.fs.usda.gov/r09/gmfl/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "North Carolina",
+  "abbr": "NC",
+  "slug": "north-carolina",
+  "forests": [
+   {
+    "name": "Croatan National Forest",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/maps-guides",
+    "maps": null,
+    "mvum": null
+   },
+   {
+    "name": "Nantahala National Forest",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/nantahala-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/northcarolina/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Pisgah National Forest",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/pisgah-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/northcarolina/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Uwharrie National Forest",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/uwharrie-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/northcarolina/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "National Forests in North Carolina",
+    "url": "https://www.fs.usda.gov/r08/northcarolina",
+    "maps": "https://www.fs.usda.gov/r08/northcarolina/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "North Dakota",
+  "abbr": "ND",
+  "slug": "north-dakota",
+  "forests": [
+   {
+    "name": "Cedar River National Grassland",
+    "url": "https://www.fs.usda.gov/r01/dpg/recreation/cedar-river-national-grassland",
+    "maps": "https://www.fs.usda.gov/r01/dpg/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Little Missouri National Grassland",
+    "url": "https://www.fs.usda.gov/r01/dpg/recreation/little-missouri-national-grassland",
+    "maps": "https://www.fs.usda.gov/r01/dpg/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Sheyenne National Grassland",
+    "url": "https://www.fs.usda.gov/r01/dpg/recreation/sheyenne-national-grassland",
+    "maps": "https://www.fs.usda.gov/r01/dpg/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Dakota Prairie National Grasslands",
+    "url": "https://www.fs.usda.gov/r01/dpg",
+    "maps": "https://www.fs.usda.gov/r01/dpg/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Ohio",
+  "abbr": "OH",
+  "slug": "ohio",
+  "forests": [
+   {
+    "name": "Wayne National Forest",
+    "url": "https://www.fs.usda.gov/r09/wayne",
+    "maps": "https://www.fs.usda.gov/r09/wayne/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/wayne/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Oklahoma",
+  "abbr": "OK",
+  "slug": "oklahoma",
+  "forests": [
+   {
+    "name": "Black Kettle National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/black-kettle-national-grasslands",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Cibola National Forest",
+    "url": "https://www.fs.usda.gov/r03/cibola",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Ouachita National Forest",
+    "url": "https://www.fs.usda.gov/r08/ouachita",
+    "maps": "https://www.fs.usda.gov/r08/ouachita/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Rita Blanca National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/rita-blanca-national-grasslands-0",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Oregon",
+  "abbr": "OR",
+  "slug": "oregon",
+  "forests": [
+   {
+    "name": "Columbia River Gorge National Scenic Area",
+    "url": "https://www.fs.usda.gov/r06/columbiarivergorge",
+    "maps": "https://www.fs.usda.gov/r06/columbiarivergorge/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Crooked River National Grassland",
+    "url": "https://www.fs.usda.gov/r06/ochoco/recreation/crooked-river-national-grassland",
+    "maps": "https://www.fs.usda.gov/r06/ochoco/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Deschutes National Forest",
+    "url": "https://www.fs.usda.gov/r06/deschutes",
+    "maps": "https://www.fs.usda.gov/r06/deschutes/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/deschutes/maps-guides/motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Fremont-Winema National Forest",
+    "url": "https://www.fs.usda.gov/r06/fremont-winema",
+    "maps": "https://www.fs.usda.gov/r06/fremont-winema/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Hells Canyon National Recreational Area",
+    "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area",
+    "maps": "https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Klamath National Forest",
+    "url": "https://www.fs.usda.gov/r05/klamath",
+    "maps": "https://www.fs.usda.gov/r05/klamath/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder"
+   },
+   {
+    "name": "Malheur National Forest",
+    "url": "https://www.fs.usda.gov/r06/malheur",
+    "maps": "https://www.fs.usda.gov/r06/malheur/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Mt. Hood National Forest",
+    "url": "https://www.fs.usda.gov/r06/mthood",
+    "maps": "https://www.fs.usda.gov/r06/mthood/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/mthood/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Ochoco National Forest",
+    "url": "https://www.fs.usda.gov/r06/ochoco",
+    "maps": "https://www.fs.usda.gov/r06/ochoco/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Rogue River-Siskiyou National Forest",
+    "url": "https://www.fs.usda.gov/r06/rogue-siskiyou",
+    "maps": "https://www.fs.usda.gov/r06/rogue-siskiyou/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Siuslaw National Forest",
+    "url": "https://www.fs.usda.gov/r06/siuslaw",
+    "maps": "https://www.fs.usda.gov/r06/siuslaw/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/siuslaw/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Umatilla National Forest",
+    "url": "https://www.fs.usda.gov/r06/umatilla",
+    "maps": "https://www.fs.usda.gov/r06/umatilla/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/umatilla/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Umpqua National Forest",
+    "url": "https://www.fs.usda.gov/r06/umpqua",
+    "maps": "https://www.fs.usda.gov/r06/umpqua/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/umpqua/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Wallowa-Whitman National Forest",
+    "url": "https://www.fs.usda.gov/r06/wallowa-whitman",
+    "maps": "https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Willamette National Forest",
+    "url": "https://www.fs.usda.gov/r06/willamette",
+    "maps": "https://www.fs.usda.gov/r06/willamette/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/willamette/maps-guides/motor-vehicle-use-map-mvum"
+   }
+  ],
+  "blm": {
+   "title": "BLM Oregon/Washington georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/oregon-washington",
+   "note": ""
+  },
+  "agencies": [
+   {
+    "title": "Oregon Department of Fish and Wildlife: hunting maps",
+    "url": "https://myodfw.com/hunting-maps",
+    "note": "ODFW says its Access & Habitat and Travel Management Area maps are now GeoPDFs."
+   }
+  ]
+ },
+ {
+  "name": "Pennsylvania",
+  "abbr": "PA",
+  "slug": "pennsylvania",
+  "forests": [
+   {
+    "name": "Allegheny National Forest",
+    "url": "https://www.fs.usda.gov/r09/allegheny",
+    "maps": "https://www.fs.usda.gov/r09/allegheny/maps-guides",
+    "mvum": "https://www.fs.usda.gov/sites/nfs/files/r09/allegheny/publication/ANF%20MVUM.pdf"
+   }
+  ],
+  "blm": null,
+  "agencies": [
+   {
+    "title": "Pennsylvania DCNR: Sproul State Forest maps",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/sproul/maps",
+    "note": "Includes a georeferenced public use map (PDF). Other state forests post their maps on their own pages."
+   }
+  ]
+ },
+ {
+  "name": "Puerto Rico",
+  "abbr": "PR",
+  "slug": "puerto-rico",
+  "forests": [
+   {
+    "name": "El Yunque National Forest",
+    "url": "https://www.fs.usda.gov/r08/elyunque",
+    "maps": "https://www.fs.usda.gov/r08/elyunque/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Rhode Island",
+  "abbr": "RI",
+  "slug": "rhode-island",
+  "forests": [],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "South Carolina",
+  "abbr": "SC",
+  "slug": "south-carolina",
+  "forests": [
+   {
+    "name": "Francis Marion and Sumter National Forests",
+    "url": "https://www.fs.usda.gov/r08/francismarionsumter",
+    "maps": "https://www.fs.usda.gov/r08/francismarionsumter/maps-guides",
+    "mvum": "https://www.fs.usda.gov/sites/nfs/files/r08/francismarionsumter/publication/Francis%20Marion%20National%20Forest%20MVUM.pdf"
+   },
+   {
+    "name": "Savannah River Site",
+    "url": "https://www.fs.usda.gov/r08/savannah-river",
+    "maps": null,
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "South Dakota",
+  "abbr": "SD",
+  "slug": "south-dakota",
+  "forests": [
+   {
+    "name": "Black Hills National Forest",
+    "url": "https://www.fs.usda.gov/r02/blackhills",
+    "maps": "https://www.fs.usda.gov/r02/blackhills/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Buffalo Gap National Grassland",
+    "url": "https://www.fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Fort Pierre National Grassland",
+    "url": "https://www.fs.usda.gov/r02/nebraska/recreation/fort-pierre-national-grassland",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Grand River National Grassland",
+    "url": "https://www.fs.usda.gov/r01/dpg/recreation/grand-river-national-grassland",
+    "maps": "https://www.fs.usda.gov/r01/dpg/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Nebraska National Forest",
+    "url": "https://www.fs.usda.gov/r02/nebraska",
+    "maps": "https://www.fs.usda.gov/r02/nebraska/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Tennessee",
+  "abbr": "TN",
+  "slug": "tennessee",
+  "forests": [
+   {
+    "name": "Cherokee National Forest",
+    "url": "https://www.fs.usda.gov/r08/cherokee",
+    "maps": "https://www.fs.usda.gov/r08/cherokee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r08/cherokee/maps-guides/mvum-frequently-asked-questions"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Texas",
+  "abbr": "TX",
+  "slug": "texas",
+  "forests": [
+   {
+    "name": "Angelina National Forest",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/angelina-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Black Kettle National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/black-kettle-national-grasslands",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Caddo National Grassland",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/caddo-lbj-national-grasslands",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Cibola National Forest",
+    "url": "https://www.fs.usda.gov/r03/cibola",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Davy Crockett National Forest",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/davy-crockett-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Lyndon B. Johnson National Grassland",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/caddo-lbj-national-grasslands",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "McClellan Creek National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/mcclellan-creek-national-grasslands",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Rita Blanca National Grassland",
+    "url": "https://www.fs.usda.gov/r03/cibola/recreation/rita-blanca-national-grasslands-0",
+    "maps": "https://www.fs.usda.gov/r03/cibola/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Sabine National Forest",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/sabine-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Sam Houston National Forest",
+    "url": "https://www.fs.usda.gov/r08/texas/recreation/sam-houston-national-forest",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "National Forests and Grasslands in Texas",
+    "url": "https://www.fs.usda.gov/r08/texas",
+    "maps": "https://www.fs.usda.gov/r08/texas/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Utah",
+  "abbr": "UT",
+  "slug": "utah",
+  "forests": [
+   {
+    "name": "Ashley National Forest",
+    "url": "https://www.fs.usda.gov/r04/ashley",
+    "maps": "https://www.fs.usda.gov/r04/ashley/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/ashley/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Caribou-Targhee National Forest",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee",
+    "maps": "https://www.fs.usda.gov/r04/caribou-targhee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Dixie National Forest",
+    "url": "https://www.fs.usda.gov/r04/dixie",
+    "maps": "https://www.fs.usda.gov/r04/dixie/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/dixie/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Fishlake National Forest",
+    "url": "https://www.fs.usda.gov/r04/fishlake",
+    "maps": "https://www.fs.usda.gov/r04/fishlake/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/fishlake/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Manti-La Sal National Forest",
+    "url": "https://www.fs.usda.gov/r04/manti-lasal",
+    "maps": "https://www.fs.usda.gov/r04/manti-lasal/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/manti-lasal/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Uinta-Wasatch-Cache National Forest",
+    "url": "https://www.fs.usda.gov/r04/uinta-wasatch-cache",
+    "maps": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   }
+  ],
+  "blm": {
+   "title": "BLM Utah georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/utah",
+   "note": ""
+  },
+  "agencies": []
+ },
+ {
+  "name": "Vermont",
+  "abbr": "VT",
+  "slug": "vermont",
+  "forests": [
+   {
+    "name": "Green Mountain and Finger Lakes National Forests",
+    "url": "https://www.fs.usda.gov/r09/gmfl",
+    "maps": "https://www.fs.usda.gov/r09/gmfl/maps-guides",
+    "mvum": null
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Virginia",
+  "abbr": "VA",
+  "slug": "virginia",
+  "forests": [
+   {
+    "name": "George Washington and Jefferson National Forests",
+    "url": "https://www.fs.usda.gov/r08/gwj",
+    "maps": "https://www.fs.usda.gov/r08/gwj/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map"
+   }
+  ],
+  "blm": {
+   "title": "BLM Eastern States georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/eastern-states",
+   "note": "Meadowood Recreation Area trail map"
+  },
+  "agencies": []
+ },
+ {
+  "name": "Washington",
+  "abbr": "WA",
+  "slug": "washington",
+  "forests": [
+   {
+    "name": "Columbia River Gorge National Scenic Area",
+    "url": "https://www.fs.usda.gov/r06/columbiarivergorge",
+    "maps": "https://www.fs.usda.gov/r06/columbiarivergorge/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Colville National Forest",
+    "url": "https://www.fs.usda.gov/r06/colville",
+    "maps": "https://www.fs.usda.gov/r06/colville/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/colville/maps-guides/motor-vehicle-use-colville-national-forest"
+   },
+   {
+    "name": "Gifford Pinchot National Forest",
+    "url": "https://www.fs.usda.gov/r06/giffordpinchot",
+    "maps": "https://www.fs.usda.gov/r06/giffordpinchot/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/giffordpinchot/maps-guides/motor-vehicle-use-map-mvum"
+   },
+   {
+    "name": "Idaho Panhandle National Forests",
+    "url": "https://www.fs.usda.gov/r01/idahopanhandle",
+    "maps": "https://www.fs.usda.gov/r01/idahopanhandle/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Mount St. Helens National Volcanic Monument",
+    "url": "https://www.fs.usda.gov/visit/national-monuments/mount-st-helens",
+    "maps": null,
+    "mvum": null
+   },
+   {
+    "name": "Mt. Baker-Snoqualmie National Forest",
+    "url": "https://www.fs.usda.gov/r06/mbs",
+    "maps": "https://www.fs.usda.gov/r06/mbs/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/mbs/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Okanogan-Wenatchee National Forest",
+    "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee",
+    "maps": "https://www.fs.usda.gov/r06/okanogan-wenatchee/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Olympic National Forest",
+    "url": "https://www.fs.usda.gov/r06/olympic",
+    "maps": "https://www.fs.usda.gov/r06/olympic/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/olympic/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Umatilla National Forest",
+    "url": "https://www.fs.usda.gov/r06/umatilla",
+    "maps": "https://www.fs.usda.gov/r06/umatilla/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r06/umatilla/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": {
+   "title": "BLM Oregon/Washington georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/oregon-washington",
+   "note": ""
+  },
+  "agencies": [
+   {
+    "title": "Washington Department of Fish and Wildlife: georeferenced maps, Columbia Basin",
+    "url": "https://wdfw.wa.gov/hunting/locations/georeferenced-pdfs",
+    "note": "Georeferenced PDF maps of the Columbia Basin Wildlife Area's regulated access areas for waterfowl hunting."
+   }
+  ]
+ },
+ {
+  "name": "West Virginia",
+  "abbr": "WV",
+  "slug": "west-virginia",
+  "forests": [
+   {
+    "name": "George Washington and Jefferson National Forests",
+    "url": "https://www.fs.usda.gov/r08/gwj",
+    "maps": "https://www.fs.usda.gov/r08/gwj/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map"
+   },
+   {
+    "name": "Monongahela National Forest",
+    "url": "https://www.fs.usda.gov/r09/monongahela",
+    "maps": "https://www.fs.usda.gov/r09/monongahela/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/monongahela/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Wisconsin",
+  "abbr": "WI",
+  "slug": "wisconsin",
+  "forests": [
+   {
+    "name": "Chequamegon-Nicolet National Forest",
+    "url": "https://www.fs.usda.gov/r09/chequamegon-nicolet",
+    "maps": "https://www.fs.usda.gov/r09/chequamegon-nicolet/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r09/chequamegon-nicolet/maps-guides/motor-vehicle-use-maps"
+   }
+  ],
+  "blm": null,
+  "agencies": []
+ },
+ {
+  "name": "Wyoming",
+  "abbr": "WY",
+  "slug": "wyoming",
+  "forests": [
+   {
+    "name": "Ashley National Forest",
+    "url": "https://www.fs.usda.gov/r04/ashley",
+    "maps": "https://www.fs.usda.gov/r04/ashley/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/ashley/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Bighorn National Forest",
+    "url": "https://www.fs.usda.gov/r02/bighorn",
+    "maps": "https://www.fs.usda.gov/r02/bighorn/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/bighorn/maps-guides/motor-vehicle-use-map"
+   },
+   {
+    "name": "Black Hills National Forest",
+    "url": "https://www.fs.usda.gov/r02/blackhills",
+    "maps": "https://www.fs.usda.gov/r02/blackhills/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Bridger-Teton National Forest",
+    "url": "https://www.fs.usda.gov/r04/bridger-teton",
+    "maps": "https://www.fs.usda.gov/r04/bridger-teton/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/bridger-teton/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Caribou-Targhee National Forest",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee",
+    "maps": "https://www.fs.usda.gov/r04/caribou-targhee/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   },
+   {
+    "name": "Medicine Bow-Routt National Forests & Thunder Basin National Grassland",
+    "url": "https://www.fs.usda.gov/r02/mbrtb",
+    "maps": "https://www.fs.usda.gov/r02/mbrtb/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Shoshone National Forest",
+    "url": "https://www.fs.usda.gov/r02/shoshone",
+    "maps": "https://www.fs.usda.gov/r02/shoshone/maps-guides",
+    "mvum": null
+   },
+   {
+    "name": "Thunder Basin National Grassland",
+    "url": "https://www.fs.usda.gov/r02/mbrtb/recreation/thunder-basin-national-grassland-0",
+    "maps": "https://www.fs.usda.gov/r02/mbrtb/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps"
+   },
+   {
+    "name": "Uinta-Wasatch-Cache National Forest",
+    "url": "https://www.fs.usda.gov/r04/uinta-wasatch-cache",
+    "maps": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides",
+    "mvum": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum"
+   }
+  ],
+  "blm": {
+   "title": "BLM Wyoming georeferenced PDF maps",
+   "url": "https://www.blm.gov/maps/georeferenced-PDFs/wyoming",
+   "note": ""
+  },
+  "agencies": [
+   {
+    "title": "Wyoming Game and Fish: Hunt Planner GeoPDF maps",
+    "url": "https://wgfd.wyo.gov/Ask-Game-and-Fish/Chris,-what-is-the-Hunt-Planner-GeoPDF-feature,-an",
+    "note": "GeoPDFs of hunt areas from the Hunt Planner, plus Walk-In Areas, Hunter Management Areas and Wildlife Habitat Management Areas."
+   }
+  ]
+ }
+]

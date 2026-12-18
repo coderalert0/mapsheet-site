@@ -75,6 +75,401 @@ No. Maps, points, tracks, photos and your position stay on your device. There's 
 
 ---
 
+# Free GeoPDF and topo maps, state by state
+
+Source page: https://coderalert0.github.io/mapsheet-site/free-geopdf-maps-by-state.html
+Every link opened and checked on December 18, 2026. Official sources only.
+
+## For every state
+
+- [USGS topoView](https://ngmdb.usgs.gov/topoview/viewer/): Browse and download single USGS topo maps, current US Topo or historical (1884 to 2006), free, as geospatial PDF, GeoTIFF, JPEG or KMZ.
+- [The National Map Downloader (USGS)](https://apps.nationalmap.gov/downloader/): Order USGS topo maps in bulk for an area, up to 5,000 at once.
+- [USGS topoBuilder](https://www.usgs.gov/programs/national-geospatial-program/topobuilder): Custom OnDemand Topo maps centred where you choose, as geospatial PDF or TIFF; the download link comes by email.
+- [Forest Service FSTopo (FSGeodata Clearinghouse)](https://data.fs.usda.gov/geodata/vector/index.php): The Forest Service's own topographic quadrangles; the clearinghouse link opens a Forest Service map viewer.
+- [Forest Service maps (national page)](https://www.fs.usda.gov/visit/maps): Explains motor vehicle use maps (MVUMs), which each national forest and grassland posts free on its own site.
+- [BLM georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs): The Bureau of Land Management's free georeferenced maps, by state office.
+
+## By state
+
+### Alabama
+
+- [Conecuh National Forest](https://www.fs.usda.gov/r08/alabama/recreation/conecuh-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/alabama/maps-guides)
+- [Talladega National Forest](https://www.fs.usda.gov/r08/alabama/recreation/talladega-national-forest-0) · [maps and guides](https://www.fs.usda.gov/r08/alabama/maps-guides)
+- [Tuskegee National Forest](https://www.fs.usda.gov/r08/alabama/recreation/tuskegee-national-forest-0) · [maps and guides](https://www.fs.usda.gov/r08/alabama/maps-guides)
+- [William B. Bankhead National Forest](https://www.fs.usda.gov/r08/alabama/recreation/bankhead-national-forest-0) · [maps and guides](https://www.fs.usda.gov/r08/alabama/maps-guides)
+- [National Forests in Alabama](https://www.fs.usda.gov/r08/alabama) · [maps and guides](https://www.fs.usda.gov/r08/alabama/maps-guides)
+
+### Alaska
+
+- [Chugach National Forest](https://www.fs.usda.gov/r10/chugach) · [maps and guides](https://www.fs.usda.gov/r10/chugach/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r10/chugach/maps-guides/motor-vehicle-use-maps)
+- [Tongass National Forest](https://www.fs.usda.gov/r10/tongass) · [maps and guides](https://www.fs.usda.gov/r10/tongass/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r10/tongass/maps-guides/motor-vehicle-use-maps)
+- [BLM Alaska georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/alaska)
+
+### Arizona
+
+- [Apache-Sitgreaves National Forests](https://www.fs.usda.gov/r03/apache-sitgreaves) · [maps and guides](https://www.fs.usda.gov/r03/apache-sitgreaves/maps-guides)
+- [Coconino National Forest](https://www.fs.usda.gov/r03/coconino) · [maps and guides](https://www.fs.usda.gov/r03/coconino/maps-guides)
+- [Coronado National Forest](https://www.fs.usda.gov/r03/coronado) · [maps and guides](https://www.fs.usda.gov/r03/coronado/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/coronado/maps-guides/motor-vehicle-use-maps)
+- [Kaibab National Forest](https://www.fs.usda.gov/r03/kaibab) · [maps and guides](https://www.fs.usda.gov/r03/kaibab/maps-guides)
+- [Prescott National Forest](https://www.fs.usda.gov/r03/prescott) · [maps and guides](https://www.fs.usda.gov/r03/prescott/maps-guides)
+- [Tonto National Forest](https://www.fs.usda.gov/r03/tonto) · [maps and guides](https://www.fs.usda.gov/r03/tonto/maps-guides)
+- [Baaj Nwaavjo I’tah Kukveni—Ancestral Footprints of the Grand Canyon National Monument](https://www.fs.usda.gov/r03/kaibab/newsroom/stories/preserving-sacred-ancestral-lands) · [maps and guides](https://www.fs.usda.gov/r03/kaibab/maps-guides)
+- [BLM Arizona georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/arizona)
+
+### Arkansas
+
+- [Ouachita National Forest](https://www.fs.usda.gov/r08/ouachita) · [maps and guides](https://www.fs.usda.gov/r08/ouachita/maps-guides)
+- [Ozark-St. Francis National Forest](https://www.fs.usda.gov/r08/ozark-stfrancis) · [maps and guides](https://www.fs.usda.gov/r08/ozark-stfrancis/maps-guides)
+
+### California
+
+- [Angeles National Forest](https://www.fs.usda.gov/r05/angeles) · [maps and guides](https://www.fs.usda.gov/r05/angeles/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Cleveland National Forest](https://www.fs.usda.gov/r05/cleveland) · [maps and guides](https://www.fs.usda.gov/r05/cleveland/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Eldorado National Forest](https://www.fs.usda.gov/r05/eldorado) · [maps and guides](https://www.fs.usda.gov/r05/eldorado/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Giant Sequoia National Monument](https://www.fs.usda.gov/r05/sequoia/recreation/explore-forest) · [maps and guides](https://www.fs.usda.gov/r05/sequoia/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Humboldt-Toiyabe National Forest](https://www.fs.usda.gov/r04/humboldt-toiyabe) · [maps and guides](https://www.fs.usda.gov/r04/humboldt-toiyabe/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/humboldt-toiyabe/data-tools/interactive-maps/motor-vehicle-use-maps-mvum)
+- [Inyo National Forest](https://www.fs.usda.gov/r05/inyo) · [maps and guides](https://www.fs.usda.gov/r05/inyo/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Klamath National Forest](https://www.fs.usda.gov/r05/klamath) · [maps and guides](https://www.fs.usda.gov/r05/klamath/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Lake Tahoe Basin Management Unit](https://www.fs.usda.gov/r05/laketahoebasin) · [maps and guides](https://www.fs.usda.gov/r05/laketahoebasin/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Lassen National Forest](https://www.fs.usda.gov/r05/lassen) · [maps and guides](https://www.fs.usda.gov/r05/lassen/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Los Padres National Forest](https://www.fs.usda.gov/r05/lospadres) · [maps and guides](https://www.fs.usda.gov/r05/lospadres/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Mendocino National Forest](https://www.fs.usda.gov/r05/mendocino) · [maps and guides](https://www.fs.usda.gov/r05/mendocino/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Modoc National Forest](https://www.fs.usda.gov/r05/modoc) · [maps and guides](https://www.fs.usda.gov/r05/modoc/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Plumas National Forest](https://www.fs.usda.gov/r05/plumas) · [maps and guides](https://www.fs.usda.gov/r05/plumas/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Rogue River-Siskiyou National Forest](https://www.fs.usda.gov/r06/rogue-siskiyou) · [maps and guides](https://www.fs.usda.gov/r06/rogue-siskiyou/maps-guides)
+- [John Wayne National Forest](https://www.fs.usda.gov/r05/johnwayne) · [maps and guides](https://www.fs.usda.gov/r05/johnwayne/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Sequoia National Forest](https://www.fs.usda.gov/r05/sequoia) · [maps and guides](https://www.fs.usda.gov/r05/sequoia/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Shasta-Trinity National Forest](https://www.fs.usda.gov/r05/shasta-trinity) · [maps and guides](https://www.fs.usda.gov/r05/shasta-trinity/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Sierra National Forest](https://www.fs.usda.gov/r05/sierra) · [maps and guides](https://www.fs.usda.gov/r05/sierra/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Six Rivers National Forest](https://www.fs.usda.gov/r05/sixrivers) · [maps and guides](https://www.fs.usda.gov/r05/sixrivers/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/sixrivers/maps-guides/motor-vehicle-use-maps)
+- [Stanislaus National Forest](https://www.fs.usda.gov/r05/stanislaus) · [maps and guides](https://www.fs.usda.gov/r05/stanislaus/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Tahoe National Forest](https://www.fs.usda.gov/r05/tahoe) · [maps and guides](https://www.fs.usda.gov/r05/tahoe/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/tahoe/maps-guides/motor-vehicle-use)
+- [Butte Valley National Grassland](https://www.fs.usda.gov/r05/klamath/about-area/butte-valley-national-grassland) · [maps and guides](https://www.fs.usda.gov/r05/klamath/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [BLM California georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/california)
+
+### Colorado
+
+- [Arapaho and Roosevelt National Forests & Pawnee National Grassland](https://www.fs.usda.gov/r02/arp) · [maps and guides](https://www.fs.usda.gov/r02/arp/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/arp/maps-guides/motor-vehicle-use-maps-mvum)
+- [Comanche National Grassland](https://www.fs.usda.gov/r02/psicc/recreation/comanche-national-grassland-0) · [maps and guides](https://www.fs.usda.gov/r02/psicc/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps)
+- [Grand Mesa, Uncompahgre and Gunnison National Forests](https://www.fs.usda.gov/r02/gmug) · [maps and guides](https://www.fs.usda.gov/r02/gmug/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/gmug/maps-guides/motor-vehicle-use-maps)
+- [Medicine Bow-Routt National Forests & Thunder Basin National Grassland](https://www.fs.usda.gov/r02/mbrtb) · [maps and guides](https://www.fs.usda.gov/r02/mbrtb/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps)
+- [Pawnee National Grassland](https://www.fs.usda.gov/r02/arp/recreation/pawnee-national-grassland) · [maps and guides](https://www.fs.usda.gov/r02/arp/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/arp/maps-guides/motor-vehicle-use-maps-mvum)
+- [Pike-San Isabel National Forests](https://www.fs.usda.gov/r02/psicc) · [maps and guides](https://www.fs.usda.gov/r02/psicc/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps)
+- [Rio Grande National Forest](https://www.fs.usda.gov/r02/riogrande) · [maps and guides](https://www.fs.usda.gov/r02/riogrande/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/riogrande/maps-guides/motor-vehicle-use-maps)
+- [Routt National Forest](https://www.fs.usda.gov/r02/mbrtb) · [maps and guides](https://www.fs.usda.gov/r02/mbrtb/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps)
+- [San Isabel National Forest](https://www.fs.usda.gov/r02/psicc) · [maps and guides](https://www.fs.usda.gov/r02/psicc/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps)
+- [San Juan National Forest](https://www.fs.usda.gov/r02/sanjuan) · [maps and guides](https://www.fs.usda.gov/r02/sanjuan/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/sanjuan/maps-guides/motor-vehicle-use-maps)
+- [White River National Forest](https://www.fs.usda.gov/r02/whiteriver) · [maps and guides](https://www.fs.usda.gov/r02/whiteriver/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/whiteriver/maps-guides/motor-vehicle-use-maps)
+- [BLM Colorado georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/colorado)
+- [Colorado Parks and Wildlife: Map Library](https://cpw.state.co.us/maps-and-gis): More than 900 map files, filterable by county and map type; CPW says it holds GeoPDF maps for phones.
+
+### Connecticut
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Delaware
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### District of Columbia
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Florida
+
+- [Apalachicola National Forest](https://www.fs.usda.gov/r08/florida/recreation/apalachicola-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/florida/maps-guides)
+- [Ocala National Forest](https://www.fs.usda.gov/r08/florida/recreation/ocala-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/florida/maps-guides)
+- [Osceola National Forest](https://www.fs.usda.gov/r08/florida/recreation/osceola-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/florida/maps-guides)
+- [National Forests in Florida](https://www.fs.usda.gov/r08/florida) · [maps and guides](https://www.fs.usda.gov/r08/florida/maps-guides)
+- [BLM Eastern States georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/eastern-states)
+
+### Georgia
+
+- [Chattahoochee-Oconee National Forests](https://www.fs.usda.gov/r08/chattahoochee-oconee) · [maps and guides](https://www.fs.usda.gov/r08/chattahoochee-oconee/maps-guides)
+
+### Hawaii
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Idaho
+
+- [Boise National Forest](https://www.fs.usda.gov/r04/boise) · [maps and guides](https://www.fs.usda.gov/r04/boise/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/boise/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Caribou-Targhee National Forest](https://www.fs.usda.gov/r04/caribou-targhee) · [maps and guides](https://www.fs.usda.gov/r04/caribou-targhee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Curlew National Grassland](https://www.fs.usda.gov/r04/caribou-targhee) · [maps and guides](https://www.fs.usda.gov/r04/caribou-targhee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Hells Canyon National Recreational Area](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area) · [maps and guides](https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum)
+- [Idaho Panhandle National Forests](https://www.fs.usda.gov/r01/idahopanhandle) · [maps and guides](https://www.fs.usda.gov/r01/idahopanhandle/maps-guides)
+- [Nez Perce-Clearwater National Forests](https://www.fs.usda.gov/r01/nezperce-clearwater) · [maps and guides](https://www.fs.usda.gov/r01/nezperce-clearwater/maps-guides)
+- [Payette National Forest](https://www.fs.usda.gov/r04/payette) · [maps and guides](https://www.fs.usda.gov/r04/payette/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/payette/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Salmon-Challis National Forest](https://www.fs.usda.gov/r04/salmon-challis) · [maps and guides](https://www.fs.usda.gov/r04/salmon-challis/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/salmon-challis/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Sawtooth National Forest](https://www.fs.usda.gov/r04/sawtooth) · [maps and guides](https://www.fs.usda.gov/r04/sawtooth/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/sawtooth/maps-guides/motor-vehicle-use-maps)
+- [Uinta-Wasatch-Cache National Forest](https://www.fs.usda.gov/r04/uinta-wasatch-cache) · [maps and guides](https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Wallowa-Whitman National Forest](https://www.fs.usda.gov/r06/wallowa-whitman) · [maps and guides](https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum)
+- [BLM Idaho georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/idaho)
+- [Idaho Fish and Game: Hunt Area Map Index](https://idfg.idaho.gov/ifwis/huntplanner/mapindex.aspx): A georeferenced PDF (600 dpi) for each hunt area.
+
+### Illinois
+
+- [Midewin National Tallgrass Prairie](https://www.fs.usda.gov/r09/midewin) · [maps and guides](https://www.fs.usda.gov/r09/midewin/maps-guides)
+- [Shawnee National Forest](https://www.fs.usda.gov/r09/shawnee) · [maps and guides](https://www.fs.usda.gov/r09/shawnee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/shawnee/multimedia/publications/motor-vehicle-use-maps)
+
+### Indiana
+
+- [Hoosier National Forest](https://www.fs.usda.gov/r09/hoosier) · [maps and guides](https://www.fs.usda.gov/r09/hoosier/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/hoosier/maps-guides/motor-vehicle-use-maps)
+
+### Iowa
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Kansas
+
+- [Cimarron National Grassland](https://www.fs.usda.gov/r02/psicc/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/psicc/maps-guides/motor-vehicle-use-maps)
+
+### Kentucky
+
+- [Daniel Boone National Forest](https://www.fs.usda.gov/r08/danielboone) · [maps and guides](https://www.fs.usda.gov/r08/danielboone/maps-guides)
+- [George Washington and Jefferson National Forests](https://www.fs.usda.gov/r08/gwj) · [maps and guides](https://www.fs.usda.gov/r08/gwj/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map)
+
+### Louisiana
+
+- [Kisatchie National Forest](https://www.fs.usda.gov/r08/kisatchie) · [maps and guides](https://www.fs.usda.gov/r08/kisatchie/maps-guides)
+
+### Maine
+
+- [White Mountain National Forest](https://www.fs.usda.gov/r09/whitemountain) · [maps and guides](https://www.fs.usda.gov/r09/whitemountain/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/whitemountain/multimedia/publications/motor-vehicle-use-maps)
+
+### Maryland
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Massachusetts
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### Michigan
+
+- [Hiawatha National Forest](https://www.fs.usda.gov/r09/hiawatha) · [maps and guides](https://www.fs.usda.gov/r09/hiawatha/maps-guides)
+- [Huron-Manistee National Forest](https://www.fs.usda.gov/r09/huron-manistee) · [maps and guides](https://www.fs.usda.gov/r09/huron-manistee/maps-guides)
+- [Ottawa National Forest](https://www.fs.usda.gov/r09/ottawa) · [maps and guides](https://www.fs.usda.gov/r09/ottawa/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/ottawa/multimedia/publications/motor-vehicle-use-maps)
+
+### Minnesota
+
+- [Chippewa National Forest](https://www.fs.usda.gov/r09/chippewa) · [maps and guides](https://www.fs.usda.gov/r09/chippewa/maps-guides)
+- [Superior National Forest](https://www.fs.usda.gov/r09/superior) · [maps and guides](https://www.fs.usda.gov/r09/superior/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/superior/multimedia/publications/motor-vehicle-use-maps)
+- [Minnesota DNR: GeoPDF maps](https://www.dnr.state.mn.us/mobile/geopdf/index.html): State forests, parks and trails, hunter walking trails, and OHV and snowmobile trails.
+
+### Mississippi
+
+- [Bienville National Forest](https://www.fs.usda.gov/r08/mississippi/offices/bienville-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [De Soto National Forest](https://www.fs.usda.gov/r08/mississippi/recreation/de-soto-ranger-district) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [Delta National Forest](https://www.fs.usda.gov/r08/mississippi/recreation/delta-national-forest-campsites) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [Holly Springs National Forest](https://www.fs.usda.gov/r08/mississippi/recreation/holly-springs) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [Homochitto National Forest](https://www.fs.usda.gov/r08/mississippi/recreation/homochitto) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [Tombigbee National Forest](https://www.fs.usda.gov/r08/mississippi/recreation/tombigbee) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+- [National Forests in Mississippi](https://www.fs.usda.gov/r08/mississippi) · [maps and guides](https://www.fs.usda.gov/r08/mississippi/maps-guides)
+
+### Missouri
+
+- [Mark Twain National Forest](https://www.fs.usda.gov/r09/marktwain) · [maps and guides](https://www.fs.usda.gov/r09/marktwain/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/marktwain/multimedia/publications/motor-vehicle-use-maps)
+
+### Montana
+
+- [Beaverhead-Deerlodge National Forest](https://www.fs.usda.gov/r01/beaverhead-deerlodge) · [maps and guides](https://www.fs.usda.gov/r01/beaverhead-deerlodge/maps-guides)
+- [Bitterroot National Forest](https://www.fs.usda.gov/r01/bitterroot) · [maps and guides](https://www.fs.usda.gov/r01/bitterroot/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r01/bitterroot/maps-guides/motor-vehicle-use-maps)
+- [Caribou-Targhee National Forest](https://www.fs.usda.gov/r04/caribou-targhee) · [maps and guides](https://www.fs.usda.gov/r04/caribou-targhee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Custer Gallatin National Forest](https://www.fs.usda.gov/r01/custergallatin) · [maps and guides](https://www.fs.usda.gov/r01/custergallatin/maps-guides)
+- [Flathead National Forest](https://www.fs.usda.gov/r01/flathead) · [maps and guides](https://www.fs.usda.gov/r01/flathead/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r01/flathead/multimedia/publications/flathead-national-forest-mvums)
+- [Helena-Lewis and Clark National Forest](https://www.fs.usda.gov/r01/helena-lewisclark) · [maps and guides](https://www.fs.usda.gov/r01/helena-lewisclark/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r01/helena-lewisclark/maps-guides/motor-vehicle-use-maps)
+- [Idaho Panhandle National Forests](https://www.fs.usda.gov/r01/idahopanhandle) · [maps and guides](https://www.fs.usda.gov/r01/idahopanhandle/maps-guides)
+- [Kootenai National Forest](https://www.fs.usda.gov/r01/kootenai) · [maps and guides](https://www.fs.usda.gov/r01/kootenai/maps-guides)
+- [Lolo National Forest](https://www.fs.usda.gov/r01/lolo) · [maps and guides](https://www.fs.usda.gov/r01/lolo/maps-guides)
+- [BLM Montana-Dakotas georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/montana-dakotas)
+
+### Nebraska
+
+- [Buffalo Gap National Grassland](https://www.fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+- [Nebraska National Forest](https://www.fs.usda.gov/r02/nebraska) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+- [Oglala National Grassland](https://www.fs.usda.gov/r02/nebraska/recreation/oglala-national-grassland) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+- [Samuel R. McKelvie National Forest](https://www.fs.usda.gov/r02/nebraska/recreation/samuel-r-mckelvie-national-forest-0) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+
+### Nevada
+
+- [Eldorado National Forest](https://www.fs.usda.gov/r05/eldorado) · [maps and guides](https://www.fs.usda.gov/r05/eldorado/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Humboldt-Toiyabe National Forest](https://www.fs.usda.gov/r04/humboldt-toiyabe) · [maps and guides](https://www.fs.usda.gov/r04/humboldt-toiyabe/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/humboldt-toiyabe/data-tools/interactive-maps/motor-vehicle-use-maps-mvum)
+- [Lake Tahoe Basin Management Unit](https://www.fs.usda.gov/r05/laketahoebasin) · [maps and guides](https://www.fs.usda.gov/r05/laketahoebasin/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [BLM Nevada georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/nevada)
+
+### New Hampshire
+
+- [White Mountain National Forest](https://www.fs.usda.gov/r09/whitemountain) · [maps and guides](https://www.fs.usda.gov/r09/whitemountain/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/whitemountain/multimedia/publications/motor-vehicle-use-maps)
+
+### New Jersey
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### New Mexico
+
+- [Carson National Forest](https://www.fs.usda.gov/r03/carson) · [maps and guides](https://www.fs.usda.gov/r03/carson/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/carson/maps-guides/motor-vehicle-use-maps)
+- [Cibola National Forest](https://www.fs.usda.gov/r03/cibola) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Coronado National Forest](https://www.fs.usda.gov/r03/coronado) · [maps and guides](https://www.fs.usda.gov/r03/coronado/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/coronado/maps-guides/motor-vehicle-use-maps)
+- [Gila National Forest](https://www.fs.usda.gov/r03/gila) · [maps and guides](https://www.fs.usda.gov/r03/gila/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/gila/maps-guides/motor-vehicle-use-maps)
+- [Kiowa National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/kiowa-national-grasslands-0) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Lincoln National Forest](https://www.fs.usda.gov/r03/lincoln) · [maps and guides](https://www.fs.usda.gov/r03/lincoln/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/lincoln/maps-guides/motor-vehicle-use-maps)
+- [Santa Fe National Forest](https://www.fs.usda.gov/r03/santafe) · [maps and guides](https://www.fs.usda.gov/r03/santafe/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/santafe/maps-guides/santa-fe-national-forest-motor-vehicle-use-maps)
+- [BLM New Mexico georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/new-mexico)
+
+### New York
+
+- [Green Mountain and Finger Lakes National Forests](https://www.fs.usda.gov/r09/gmfl) · [maps and guides](https://www.fs.usda.gov/r09/gmfl/maps-guides)
+
+### North Carolina
+
+- [Croatan National Forest](https://www.fs.usda.gov/r08/northcarolina/maps-guides)
+- [Nantahala National Forest](https://www.fs.usda.gov/r08/northcarolina/recreation/nantahala-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/northcarolina/maps-guides)
+- [Pisgah National Forest](https://www.fs.usda.gov/r08/northcarolina/recreation/pisgah-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/northcarolina/maps-guides)
+- [Uwharrie National Forest](https://www.fs.usda.gov/r08/northcarolina/recreation/uwharrie-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/northcarolina/maps-guides)
+- [National Forests in North Carolina](https://www.fs.usda.gov/r08/northcarolina) · [maps and guides](https://www.fs.usda.gov/r08/northcarolina/maps-guides)
+
+### North Dakota
+
+- [Cedar River National Grassland](https://www.fs.usda.gov/r01/dpg/recreation/cedar-river-national-grassland) · [maps and guides](https://www.fs.usda.gov/r01/dpg/maps-guides)
+- [Little Missouri National Grassland](https://www.fs.usda.gov/r01/dpg/recreation/little-missouri-national-grassland) · [maps and guides](https://www.fs.usda.gov/r01/dpg/maps-guides)
+- [Sheyenne National Grassland](https://www.fs.usda.gov/r01/dpg/recreation/sheyenne-national-grassland) · [maps and guides](https://www.fs.usda.gov/r01/dpg/maps-guides)
+- [Dakota Prairie National Grasslands](https://www.fs.usda.gov/r01/dpg) · [maps and guides](https://www.fs.usda.gov/r01/dpg/maps-guides)
+
+### Ohio
+
+- [Wayne National Forest](https://www.fs.usda.gov/r09/wayne) · [maps and guides](https://www.fs.usda.gov/r09/wayne/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/wayne/maps-guides/motor-vehicle-use-maps)
+
+### Oklahoma
+
+- [Black Kettle National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/black-kettle-national-grasslands) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Cibola National Forest](https://www.fs.usda.gov/r03/cibola) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Ouachita National Forest](https://www.fs.usda.gov/r08/ouachita) · [maps and guides](https://www.fs.usda.gov/r08/ouachita/maps-guides)
+- [Rita Blanca National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/rita-blanca-national-grasslands-0) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+
+### Oregon
+
+- [Columbia River Gorge National Scenic Area](https://www.fs.usda.gov/r06/columbiarivergorge) · [maps and guides](https://www.fs.usda.gov/r06/columbiarivergorge/maps-guides)
+- [Crooked River National Grassland](https://www.fs.usda.gov/r06/ochoco/recreation/crooked-river-national-grassland) · [maps and guides](https://www.fs.usda.gov/r06/ochoco/maps-guides)
+- [Deschutes National Forest](https://www.fs.usda.gov/r06/deschutes) · [maps and guides](https://www.fs.usda.gov/r06/deschutes/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/deschutes/maps-guides/motor-vehicle-use-maps-mvum)
+- [Fremont-Winema National Forest](https://www.fs.usda.gov/r06/fremont-winema) · [maps and guides](https://www.fs.usda.gov/r06/fremont-winema/maps-guides)
+- [Hells Canyon National Recreational Area](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area) · [maps and guides](https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum)
+- [Klamath National Forest](https://www.fs.usda.gov/r05/klamath) · [maps and guides](https://www.fs.usda.gov/r05/klamath/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r05/data-tools/interactive-maps/mvum-finder)
+- [Malheur National Forest](https://www.fs.usda.gov/r06/malheur) · [maps and guides](https://www.fs.usda.gov/r06/malheur/maps-guides)
+- [Mt. Hood National Forest](https://www.fs.usda.gov/r06/mthood) · [maps and guides](https://www.fs.usda.gov/r06/mthood/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/mthood/maps-guides/motor-vehicle-use-maps)
+- [Ochoco National Forest](https://www.fs.usda.gov/r06/ochoco) · [maps and guides](https://www.fs.usda.gov/r06/ochoco/maps-guides)
+- [Rogue River-Siskiyou National Forest](https://www.fs.usda.gov/r06/rogue-siskiyou) · [maps and guides](https://www.fs.usda.gov/r06/rogue-siskiyou/maps-guides)
+- [Siuslaw National Forest](https://www.fs.usda.gov/r06/siuslaw) · [maps and guides](https://www.fs.usda.gov/r06/siuslaw/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/siuslaw/maps-guides/motor-vehicle-use-maps)
+- [Umatilla National Forest](https://www.fs.usda.gov/r06/umatilla) · [maps and guides](https://www.fs.usda.gov/r06/umatilla/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/umatilla/maps-guides/motor-vehicle-use-maps)
+- [Umpqua National Forest](https://www.fs.usda.gov/r06/umpqua) · [maps and guides](https://www.fs.usda.gov/r06/umpqua/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/umpqua/maps-guides/motor-vehicle-use-maps)
+- [Wallowa-Whitman National Forest](https://www.fs.usda.gov/r06/wallowa-whitman) · [maps and guides](https://www.fs.usda.gov/r06/wallowa-whitman/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area-motor-vehicle-use-maps-mvum)
+- [Willamette National Forest](https://www.fs.usda.gov/r06/willamette) · [maps and guides](https://www.fs.usda.gov/r06/willamette/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/willamette/maps-guides/motor-vehicle-use-map-mvum)
+- [BLM Oregon/Washington georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/oregon-washington)
+- [Oregon Department of Fish and Wildlife: hunting maps](https://myodfw.com/hunting-maps): ODFW says its Access & Habitat and Travel Management Area maps are now GeoPDFs.
+
+### Pennsylvania
+
+- [Allegheny National Forest](https://www.fs.usda.gov/r09/allegheny) · [maps and guides](https://www.fs.usda.gov/r09/allegheny/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/sites/nfs/files/r09/allegheny/publication/ANF%20MVUM.pdf)
+- [Pennsylvania DCNR: Sproul State Forest maps](https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/sproul/maps): Includes a georeferenced public use map (PDF). Other state forests post their maps on their own pages.
+
+### Puerto Rico
+
+- [El Yunque National Forest](https://www.fs.usda.gov/r08/elyunque) · [maps and guides](https://www.fs.usda.gov/r08/elyunque/maps-guides)
+
+### Rhode Island
+
+- The USGS topo maps cover the whole state; no other official GeoPDF source is listed.
+
+### South Carolina
+
+- [Francis Marion and Sumter National Forests](https://www.fs.usda.gov/r08/francismarionsumter) · [maps and guides](https://www.fs.usda.gov/r08/francismarionsumter/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/sites/nfs/files/r08/francismarionsumter/publication/Francis%20Marion%20National%20Forest%20MVUM.pdf)
+- [Savannah River Site](https://www.fs.usda.gov/r08/savannah-river)
+
+### South Dakota
+
+- [Black Hills National Forest](https://www.fs.usda.gov/r02/blackhills) · [maps and guides](https://www.fs.usda.gov/r02/blackhills/maps-guides)
+- [Buffalo Gap National Grassland](https://www.fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+- [Fort Pierre National Grassland](https://www.fs.usda.gov/r02/nebraska/recreation/fort-pierre-national-grassland) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+- [Grand River National Grassland](https://www.fs.usda.gov/r01/dpg/recreation/grand-river-national-grassland) · [maps and guides](https://www.fs.usda.gov/r01/dpg/maps-guides)
+- [Nebraska National Forest](https://www.fs.usda.gov/r02/nebraska) · [maps and guides](https://www.fs.usda.gov/r02/nebraska/maps-guides)
+
+### Tennessee
+
+- [Cherokee National Forest](https://www.fs.usda.gov/r08/cherokee) · [maps and guides](https://www.fs.usda.gov/r08/cherokee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r08/cherokee/maps-guides/mvum-frequently-asked-questions)
+
+### Texas
+
+- [Angelina National Forest](https://www.fs.usda.gov/r08/texas/recreation/angelina-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [Black Kettle National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/black-kettle-national-grasslands) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Caddo National Grassland](https://www.fs.usda.gov/r08/texas/recreation/caddo-lbj-national-grasslands) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [Cibola National Forest](https://www.fs.usda.gov/r03/cibola) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Davy Crockett National Forest](https://www.fs.usda.gov/r08/texas/recreation/davy-crockett-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [Lyndon B. Johnson National Grassland](https://www.fs.usda.gov/r08/texas/recreation/caddo-lbj-national-grasslands) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [McClellan Creek National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/mcclellan-creek-national-grasslands) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Rita Blanca National Grassland](https://www.fs.usda.gov/r03/cibola/recreation/rita-blanca-national-grasslands-0) · [maps and guides](https://www.fs.usda.gov/r03/cibola/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r03/cibola/maps-guides/motor-vehicle-use-maps)
+- [Sabine National Forest](https://www.fs.usda.gov/r08/texas/recreation/sabine-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [Sam Houston National Forest](https://www.fs.usda.gov/r08/texas/recreation/sam-houston-national-forest) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+- [National Forests and Grasslands in Texas](https://www.fs.usda.gov/r08/texas) · [maps and guides](https://www.fs.usda.gov/r08/texas/maps-guides)
+
+### Utah
+
+- [Ashley National Forest](https://www.fs.usda.gov/r04/ashley) · [maps and guides](https://www.fs.usda.gov/r04/ashley/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/ashley/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Caribou-Targhee National Forest](https://www.fs.usda.gov/r04/caribou-targhee) · [maps and guides](https://www.fs.usda.gov/r04/caribou-targhee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Dixie National Forest](https://www.fs.usda.gov/r04/dixie) · [maps and guides](https://www.fs.usda.gov/r04/dixie/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/dixie/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Fishlake National Forest](https://www.fs.usda.gov/r04/fishlake) · [maps and guides](https://www.fs.usda.gov/r04/fishlake/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/fishlake/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Manti-La Sal National Forest](https://www.fs.usda.gov/r04/manti-lasal) · [maps and guides](https://www.fs.usda.gov/r04/manti-lasal/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/manti-lasal/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Uinta-Wasatch-Cache National Forest](https://www.fs.usda.gov/r04/uinta-wasatch-cache) · [maps and guides](https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [BLM Utah georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/utah)
+
+### Vermont
+
+- [Green Mountain and Finger Lakes National Forests](https://www.fs.usda.gov/r09/gmfl) · [maps and guides](https://www.fs.usda.gov/r09/gmfl/maps-guides)
+
+### Virginia
+
+- [George Washington and Jefferson National Forests](https://www.fs.usda.gov/r08/gwj) · [maps and guides](https://www.fs.usda.gov/r08/gwj/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map)
+- [BLM Eastern States georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/eastern-states)
+
+### Washington
+
+- [Columbia River Gorge National Scenic Area](https://www.fs.usda.gov/r06/columbiarivergorge) · [maps and guides](https://www.fs.usda.gov/r06/columbiarivergorge/maps-guides)
+- [Colville National Forest](https://www.fs.usda.gov/r06/colville) · [maps and guides](https://www.fs.usda.gov/r06/colville/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/colville/maps-guides/motor-vehicle-use-colville-national-forest)
+- [Gifford Pinchot National Forest](https://www.fs.usda.gov/r06/giffordpinchot) · [maps and guides](https://www.fs.usda.gov/r06/giffordpinchot/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/giffordpinchot/maps-guides/motor-vehicle-use-map-mvum)
+- [Idaho Panhandle National Forests](https://www.fs.usda.gov/r01/idahopanhandle) · [maps and guides](https://www.fs.usda.gov/r01/idahopanhandle/maps-guides)
+- [Mount St. Helens National Volcanic Monument](https://www.fs.usda.gov/visit/national-monuments/mount-st-helens)
+- [Mt. Baker-Snoqualmie National Forest](https://www.fs.usda.gov/r06/mbs) · [maps and guides](https://www.fs.usda.gov/r06/mbs/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/mbs/maps-guides/motor-vehicle-use-maps)
+- [Okanogan-Wenatchee National Forest](https://www.fs.usda.gov/r06/okanogan-wenatchee) · [maps and guides](https://www.fs.usda.gov/r06/okanogan-wenatchee/maps-guides)
+- [Olympic National Forest](https://www.fs.usda.gov/r06/olympic) · [maps and guides](https://www.fs.usda.gov/r06/olympic/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/olympic/maps-guides/motor-vehicle-use-maps)
+- [Umatilla National Forest](https://www.fs.usda.gov/r06/umatilla) · [maps and guides](https://www.fs.usda.gov/r06/umatilla/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r06/umatilla/maps-guides/motor-vehicle-use-maps)
+- [BLM Oregon/Washington georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/oregon-washington)
+- [Washington Department of Fish and Wildlife: georeferenced maps, Columbia Basin](https://wdfw.wa.gov/hunting/locations/georeferenced-pdfs): Georeferenced PDF maps of the Columbia Basin Wildlife Area's regulated access areas for waterfowl hunting.
+
+### West Virginia
+
+- [George Washington and Jefferson National Forests](https://www.fs.usda.gov/r08/gwj) · [maps and guides](https://www.fs.usda.gov/r08/gwj/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r08/gwj/maps-guides/motor-vehicle-use-map)
+- [Monongahela National Forest](https://www.fs.usda.gov/r09/monongahela) · [maps and guides](https://www.fs.usda.gov/r09/monongahela/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/monongahela/maps-guides/motor-vehicle-use-maps)
+
+### Wisconsin
+
+- [Chequamegon-Nicolet National Forest](https://www.fs.usda.gov/r09/chequamegon-nicolet) · [maps and guides](https://www.fs.usda.gov/r09/chequamegon-nicolet/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r09/chequamegon-nicolet/maps-guides/motor-vehicle-use-maps)
+
+### Wyoming
+
+- [Ashley National Forest](https://www.fs.usda.gov/r04/ashley) · [maps and guides](https://www.fs.usda.gov/r04/ashley/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/ashley/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Bighorn National Forest](https://www.fs.usda.gov/r02/bighorn) · [maps and guides](https://www.fs.usda.gov/r02/bighorn/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/bighorn/maps-guides/motor-vehicle-use-map)
+- [Black Hills National Forest](https://www.fs.usda.gov/r02/blackhills) · [maps and guides](https://www.fs.usda.gov/r02/blackhills/maps-guides)
+- [Bridger-Teton National Forest](https://www.fs.usda.gov/r04/bridger-teton) · [maps and guides](https://www.fs.usda.gov/r04/bridger-teton/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/bridger-teton/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Caribou-Targhee National Forest](https://www.fs.usda.gov/r04/caribou-targhee) · [maps and guides](https://www.fs.usda.gov/r04/caribou-targhee/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/caribou-targhee/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [Medicine Bow-Routt National Forests & Thunder Basin National Grassland](https://www.fs.usda.gov/r02/mbrtb) · [maps and guides](https://www.fs.usda.gov/r02/mbrtb/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps)
+- [Shoshone National Forest](https://www.fs.usda.gov/r02/shoshone) · [maps and guides](https://www.fs.usda.gov/r02/shoshone/maps-guides)
+- [Thunder Basin National Grassland](https://www.fs.usda.gov/r02/mbrtb/recreation/thunder-basin-national-grassland-0) · [maps and guides](https://www.fs.usda.gov/r02/mbrtb/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r02/mbrtb/maps-guides/motor-vehicle-use-maps)
+- [Uinta-Wasatch-Cache National Forest](https://www.fs.usda.gov/r04/uinta-wasatch-cache) · [maps and guides](https://www.fs.usda.gov/r04/uinta-wasatch-cache/maps-guides) · [motor vehicle use maps](https://www.fs.usda.gov/r04/uinta-wasatch-cache/data-tools/interactive-maps/motorized-vehicle-use-maps-mvum)
+- [BLM Wyoming georeferenced PDF maps](https://www.blm.gov/maps/georeferenced-PDFs/wyoming)
+- [Wyoming Game and Fish: Hunt Planner GeoPDF maps](https://wgfd.wyo.gov/Ask-Game-and-Fish/Chris,-what-is-the-Hunt-Planner-GeoPDF-feature,-an): GeoPDFs of hunt areas from the Hunt Planner, plus Walk-In Areas, Hunter Management Areas and Wildlife Habitat Management Areas.
+
+
+---
+
 # What is a geospatial PDF?
 
 > A geospatial (georeferenced) PDF is an ordinary PDF map that also stores the information needed to convert any point on the page into real-world coordinates. The coordinates are written inside the file, using either the ISO 32000 geospatial measure dictionary or the older OGC best-practice encoding (LGIDict), so a GPS app can place your position on the map without a network connection.

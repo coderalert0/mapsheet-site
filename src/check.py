@@ -117,14 +117,34 @@ for url in re.findall(r"\((https://coderalert0\.github\.io/mapsheet-site/[^)]+)\
         errors.append(f"llms.txt: broken link {url}")
 
 if "--external" in sys.argv:
+    import time
+    from urllib.parse import urlparse
     agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15"
-    for url in sorted(u for u in outside if "coderalert0.github.io" not in u and "schema.org" not in u):
+    last = {}   # host -> time of the last request: the map directory links ~300 Forest Service pages, which throttle bursts
+
+    def fetch(url):
+        host = urlparse(url).netloc
+        wait = 2.5 - (time.time() - last.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        last[host] = time.time()
         try:
-            code = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": agent}), timeout=25).status
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": agent}), timeout=25).status
         except urllib.error.HTTPError as e:
-            code = e.code
+            return e.code
         except Exception as e:
-            code = repr(e)[:60]
+            return repr(e)[:60]
+
+    # The map directory's ~340 links are opened slowly by its own link check (src/data/link-check.json); links that check
+    # passed today aren't fetched again.
+    from datetime import date as _date
+    directory_check = json.loads((ROOT / "src" / "data" / "link-check.json").read_text())
+    passed_today = {u for u, c in directory_check["status"].items() if c == 200} if directory_check["checked"] == _date.today().isoformat() else set()
+    for url in sorted(u for u in outside if "coderalert0.github.io" not in u and "schema.org" not in u and u not in passed_today):
+        code = fetch(url)
+        if code in (403, 429, 503):   # throttled: back off once and try again
+            time.sleep(45)
+            code = fetch(url)
         if code != 200:
             print(f"  outside link {code}: {url}")
 
